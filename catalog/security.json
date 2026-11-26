@@ -1,0 +1,17 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Security",
+  "description": "Privacy, access and protection.",
+  "style": "3d",
+  "icons": [
+    {"key": "fingerprint", "subject": "a single fingerprint made of curved ridges", "tags": ["biometric", "touch id", "identity"]},
+    {"key": "eye", "subject": "an open eye", "tags": ["view", "visible", "watch"]},
+    {"key": "eye-off", "subject": "an eye with a diagonal line through it", "tags": ["hidden", "private", "invisible"]},
+    {"key": "verified", "subject": "a round badge with a scalloped edge and a check mark", "tags": ["verified", "trusted", "approved"]},
+    {"key": "admin", "subject": "a shield with a simple person bust on its front and a small gear badge at its corner", "tags": ["administrator", "moderator", "role"]},
+    {"key": "ban", "subject": "a round prohibition sign with a diagonal bar", "tags": ["block", "forbidden", "not allowed"]},
+    {"key": "siren", "subject": "a rotating emergency siren light on a small base", "tags": ["alarm", "alert", "emergency"]},
+    {"key": "cctv", "subject": "a security camera on a wall mount", "tags": ["surveillance", "camera", "monitor"]},
+    {"key": "safe", "subject": "a strong metal safe with its door slightly open, a round combination dial and a big handle, no letters, no numbers, no writing anywhere", "tags": ["vault", "secure", "valuables"]}
+  ]
+}

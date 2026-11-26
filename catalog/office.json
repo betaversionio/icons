@@ -1,0 +1,22 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Office",
+  "description": "Work, files and getting things done.",
+  "style": "3d",
+  "icons": [
+    {"key": "folder", "subject": "a closed file folder with a tab", "tags": ["directory", "files", "documents"]},
+    {"key": "clipboard", "subject": "a clipboard holding a blank sheet of paper, no letters, no numbers, no writing anywhere", "tags": ["notes", "form", "checklist"]},
+    {"key": "sticky-note", "subject": "a square sticky note with its corner slightly curled, no letters, no numbers, no writing anywhere", "tags": ["note", "memo", "reminder"]},
+    {"key": "push-pin", "subject": "a push pin with a round flat head and a pointed metal needle, stuck at an angle into a small cork board", "tags": ["pin", "attach", "board"]},
+    {"key": "paperclip", "subject": "a large bent paperclip", "tags": ["attach", "attachment", "clip"]},
+    {"key": "stapler", "subject": "a desk stapler", "tags": ["staple", "office", "papers"]},
+    {"key": "calculator", "subject": "a pocket calculator with a blank screen and rows of blank buttons, no letters, no numbers, no writing anywhere", "tags": ["math", "accounting", "calculate"]},
+    {"key": "stopwatch", "subject": "a stopwatch with a button on top", "tags": ["timer", "time", "speed"]},
+    {"key": "hourglass", "subject": "an hourglass with sand running down", "tags": ["wait", "time", "loading"]},
+    {"key": "checklist", "subject": "a sheet with three round check boxes, all ticked, no letters, no numbers, no writing anywhere", "tags": ["tasks", "todo", "done"]},
+    {"key": "filter", "subject": "a funnel shape", "tags": ["filter", "sort", "refine"]},
+    {"key": "sliders", "subject": "three vertical slider bars with round knobs at different heights", "tags": ["controls", "adjust", "settings"]},
+    {"key": "layers", "subject": "three flat squares stacked on top of each other with gaps between them", "tags": ["stack", "levels", "design"]},
+    {"key": "flag", "subject": "a waving flag on a short pole", "tags": ["milestone", "report", "goal"]}
+  ]
+}

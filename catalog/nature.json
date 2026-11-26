@@ -1,0 +1,21 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Nature",
+  "description": "Landscapes, plants and the natural world.",
+  "style": "3d",
+  "icons": [
+    {"key": "mountain", "subject": "two mountain peaks with snow caps", "tags": ["hills", "peak", "landscape"]},
+    {"key": "tree", "subject": "a round leafy tree with a trunk", "tags": ["forest", "park", "nature"]},
+    {"key": "palm-tree", "subject": "a palm tree on a small sandy island", "tags": ["tropical", "beach", "island"]},
+    {"key": "flower", "subject": "a single flower with round petals and two leaves on its stem", "tags": ["blossom", "garden", "bloom"]},
+    {"key": "leaf", "subject": "a single leaf with visible veins", "tags": ["eco", "green", "plant"]},
+    {"key": "water-drop", "subject": "a single large teardrop-shaped water droplet with a small splash at its base", "tags": ["water", "liquid", "rain"]},
+    {"key": "fire", "subject": "a flickering flame", "tags": ["flame", "hot", "burn"]},
+    {"key": "lightning", "subject": "a thick zigzag lightning bolt", "tags": ["bolt", "energy", "electric"]},
+    {"key": "moon", "subject": "a crescent moon with two small stars beside it", "tags": ["night", "sleep", "dark mode"]},
+    {"key": "waves", "subject": "three rolling ocean waves", "tags": ["sea", "ocean", "water"]},
+    {"key": "recycle", "subject": "a recycling bin with a symbol of three arrows chasing each other in a triangle on its front", "tags": ["recycling", "eco", "sustainable"]},
+    {"key": "cactus", "subject": "a cactus with two arms in a small pot", "tags": ["desert", "plant", "succulent"]},
+    {"key": "mushroom", "subject": "a mushroom with a round spotted cap", "tags": ["fungi", "forest", "nature"]}
+  ]
+}

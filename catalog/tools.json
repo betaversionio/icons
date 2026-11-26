@@ -1,0 +1,22 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Tools",
+  "description": "Tools, building and making things.",
+  "style": "3d",
+  "icons": [
+    {"key": "hammer", "subject": "a claw hammer", "tags": ["tool", "build", "fix"]},
+    {"key": "wrench", "subject": "an adjustable wrench", "tags": ["spanner", "repair", "tool"]},
+    {"key": "screwdriver", "subject": "a screwdriver with a thick rounded handle and a long thin metal shaft, lying diagonally", "tags": ["tool", "fix", "repair"]},
+    {"key": "hard-hat", "subject": "a construction hard hat", "tags": ["helmet", "safety", "construction"]},
+    {"key": "construction", "subject": "a striped construction barrier with a traffic cone beside it", "tags": ["roadwork", "under construction", "barrier"]},
+    {"key": "factory", "subject": "a factory building with a sawtooth roof and a chimney", "tags": ["industry", "manufacturing", "plant"]},
+    {"key": "warehouse", "subject": "a warehouse building with a large rolling door and stacked boxes", "tags": ["storage", "logistics", "depot"]},
+    {"key": "gavel", "subject": "a judge's wooden gavel resting on its round block", "tags": ["law", "legal", "auction"]},
+    {"key": "fountain-pen", "subject": "a fountain pen with its nib pointing down", "tags": ["write", "sign", "pen"]},
+    {"key": "paintbrush", "subject": "a flat paintbrush with a long handle and paint on its bristles, beside a small open paint pot", "tags": ["paint", "design", "art"]},
+    {"key": "ruler", "subject": "a straight ruler lying at an angle beside a set square triangle, no letters, no numbers, no writing anywhere", "tags": ["measure", "scale", "geometry"]},
+    {"key": "magnet", "subject": "a horseshoe magnet", "tags": ["attract", "magnetic", "science"]},
+    {"key": "ladder", "subject": "a step ladder standing open", "tags": ["climb", "step", "maintenance"]},
+    {"key": "measuring-tape", "subject": "a round tape measure case with the measuring tape pulled out in a long straight strip, no letters, no numbers, no writing anywhere", "tags": ["measure", "length", "diy"]}
+  ]
+}

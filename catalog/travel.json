@@ -1,0 +1,28 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Travel",
+  "description": "Trips, transport and places to go.",
+  "style": "3d",
+  "icons": [
+    {"key": "world-map", "subject": "a folded world map lying open with a location pin on it, no letters, no numbers, no writing anywhere", "tags": ["map", "world", "explore"]},
+    {"key": "map", "subject": "a folded paper map with a dotted route line and a small flag, no letters, no numbers, no writing anywhere", "tags": ["route", "directions", "navigation"]},
+    {"key": "compass", "subject": "a round magnetic compass with a diamond needle, no letters, no numbers, no writing anywhere", "tags": ["direction", "navigate", "explore"]},
+    {"key": "airplane", "subject": "a passenger airplane flying upward to the right", "tags": ["flight", "plane", "travel"]},
+    {"key": "luggage", "subject": "a rolling suitcase with a pull handle and two wheels", "tags": ["suitcase", "baggage", "trip"]},
+    {"key": "passport", "subject": "an open passport booklet showing a page with a round photo and a few short bars, with a small globe emblem on its cover, no letters, no numbers, no writing anywhere", "tags": ["travel document", "id", "visa"]},
+    {"key": "hotel", "subject": "a hotel bell on a desk beside a room key with a round tag, no letters, no numbers, no writing anywhere", "tags": ["stay", "booking", "check in"]},
+    {"key": "beach", "subject": "a beach umbrella over a deck chair on a small patch of sand", "tags": ["vacation", "holiday", "summer"]},
+    {"key": "tent", "subject": "a camping tent with its door flap open and a small campfire beside it", "tags": ["camping", "outdoors", "adventure"]},
+    {"key": "sailboat", "subject": "a small sailboat with two sails on a little wave", "tags": ["boat", "sailing", "sea"]},
+    {"key": "ferry", "subject": "a passenger ferry boat with two decks and round windows", "tags": ["ship", "ferry", "cruise"]},
+    {"key": "train", "subject": "a modern passenger train seen from the front side", "tags": ["rail", "railway", "commute"]},
+    {"key": "taxi", "subject": "a taxi car with a sign on its roof, no letters, no numbers, no writing anywhere", "tags": ["cab", "ride", "car"]},
+    {"key": "bicycle", "subject": "a bicycle seen from the side", "tags": ["bike", "cycling", "ride"]},
+    {"key": "scooter", "subject": "a motor scooter seen from the side", "tags": ["moped", "two wheeler", "ride"]},
+    {"key": "gas-station", "subject": "a fuel pump with a nozzle hanging on its side, no letters, no numbers, no writing anywhere", "tags": ["petrol", "fuel", "gas"]},
+    {"key": "parking", "subject": "a parking sign with a big letter-free car symbol on a pole", "tags": ["park", "car park", "garage"]},
+    {"key": "traffic-light", "subject": "a tall traffic light box with three big round lamps stacked vertically, each lamp under a small hood", "tags": ["signal", "road", "stop"]},
+    {"key": "ticket", "subject": "two paper tickets with round notches on their sides and a dashed tear line, one overlapping the other, no letters, no numbers, no writing anywhere", "tags": ["pass", "admission", "booking"]},
+    {"key": "landmark", "subject": "a classical building with columns and a triangular roof", "tags": ["museum", "monument", "sightseeing"]}
+  ]
+}

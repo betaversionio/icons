@@ -1,0 +1,15 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Communication",
+  "description": "Signals, networks and staying in touch.",
+  "style": "3d",
+  "icons": [
+    {"key": "wifi", "subject": "a wifi symbol made of three curved arcs above a dot", "tags": ["internet", "wireless", "network"]},
+    {"key": "satellite-dish", "subject": "a satellite dish on a stand with signal waves", "tags": ["satellite", "broadcast", "signal"]},
+    {"key": "cell-tower", "subject": "a mobile phone tower with signal waves on both sides", "tags": ["network", "signal", "mobile"]},
+    {"key": "translate", "subject": "two overlapping speech bubbles with a small globe between them, no letters, no numbers, no writing anywhere", "tags": ["language", "translation", "localize"]},
+    {"key": "rss", "subject": "a rounded square tile with a dot in its bottom left corner and two curved arcs spreading out from the dot", "tags": ["feed", "subscribe", "news"]},
+    {"key": "sms", "subject": "a smartphone with a speech bubble with three dots coming out of it", "tags": ["text message", "chat", "message"]},
+    {"key": "walkie-talkie", "subject": "a walkie-talkie radio with an antenna", "tags": ["radio", "talk", "two way"]}
+  ]
+}

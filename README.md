@@ -2,7 +2,7 @@
 
 <h1>BetaIcons</h1>
 
-<p><strong>335 recolourable 3D icons. One SVG, any brand colours.</strong></p>
+<p><strong>500+ recolourable 3D icons. One SVG, any brand colours.</strong></p>
 
 <p>Every icon comes in <strong>3D</strong> and <strong>flat</strong>, takes your two colours through two CSS variables,<br>
 and weighs about 5 KB. Use them as SVG, PNG, or React and React Native components.</p>
@@ -52,7 +52,7 @@ rebuilt as light and dark layers, so they keep their depth in **whatever two col
 
 ## Why BetaIcons
 
-- **335 icons in 30 categories:** everyday UI, developer tools, AI, payments, devices, media, careers, education and more.
+- **500+ icons in 40+ categories:** everyday UI, developer tools, AI, shopping, travel, food, home, health, sports, animals, education and more.
 - **3D and flat:** every icon in both styles, the same shape and framing, so you can switch style without redesigning.
 - **Your brand colours:** set `--icon-primary` and `--icon-secondary` once and every icon follows. No re-exporting.
 - **Tiny, sharp SVGs:** about 5 KB per icon (median), crisp from 16 px to a full hero image.
@@ -130,21 +130,27 @@ Component names are the category and icon name in PascalCase: `weather/partly-cl
 
 | Category | Icons | | Category | Icons |
 |---|---:|---|---|---:|
-| School | 46 | | Payments | 8 |
-| School Subjects | 32 | | Vehicles | 8 |
-| School Life | 28 | | Announcements | 7 |
-| Developer | 23 | | Files | 7 |
-| Essentials | 23 | | Empty States | 7 |
-| Guides | 17 | | Careers | 6 |
-| Campus | 12 | | Events | 6 |
-| Leave | 11 | | Media | 6 |
-| Certificates | 10 | | Weather | 6 |
-| Devices | 10 | | AI | 5 |
-| Website | 10 | | AI Assistant | 5 |
-| HR & Payroll | 9 | | Gate Pass | 5 |
-| Community | 8 | | Notifications | 5 |
-| Library | 8 | | Activity | 4 |
-| | | | Articles, Places | 2, 1 |
+| School | 46 | | HR & Payroll | 9 |
+| School Subjects | 32 | | Security | 9 |
+| School Life | 28 | | Community | 8 |
+| Developer | 23 | | Library | 8 |
+| Essentials | 23 | | Payments | 8 |
+| Travel | 20 | | Vehicles | 8 |
+| Food & Drink | 18 | | Announcements | 7 |
+| Guides | 17 | | Communication | 7 |
+| Home | 17 | | Empty States | 7 |
+| Sports & Games | 16 | | Files | 7 |
+| Animals | 14 | | Careers | 6 |
+| Office | 14 | | Events | 6 |
+| Shopping | 14 | | Media | 6 |
+| Tools | 14 | | Weather | 6 |
+| Nature | 13 | | AI | 5 |
+| Campus | 12 | | AI Assistant | 5 |
+| Health | 11 | | Gate Pass | 5 |
+| Leave | 11 | | Notifications | 5 |
+| Certificates | 10 | | Activity | 4 |
+| Devices | 10 | | Articles | 2 |
+| Website | 10 | | Places | 1 |
 
 ## How they're made
 

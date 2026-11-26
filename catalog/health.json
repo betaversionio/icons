@@ -1,0 +1,19 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Health",
+  "description": "Medicine, care and wellbeing.",
+  "style": "3d",
+  "icons": [
+    {"key": "hospital", "subject": "a hospital building with a cross on its front", "tags": ["clinic", "medical", "emergency"]},
+    {"key": "pills", "subject": "a pill bottle with two capsules beside it, no letters, no numbers, no writing anywhere", "tags": ["medicine", "medication", "pharmacy"]},
+    {"key": "syringe", "subject": "a syringe with a needle", "tags": ["vaccine", "injection", "shot"]},
+    {"key": "bandage", "subject": "an adhesive bandage strip crossed over another", "tags": ["plaster", "first aid", "injury"]},
+    {"key": "stethoscope", "subject": "a doctor's stethoscope", "tags": ["doctor", "checkup", "medical"]},
+    {"key": "heartbeat", "subject": "a heart with a heartbeat pulse line across it", "tags": ["pulse", "cardio", "health"]},
+    {"key": "face-mask", "subject": "a surgical face mask with ear loops", "tags": ["mask", "protection", "hygiene"]},
+    {"key": "wheelchair", "subject": "a wheelchair seen from the side", "tags": ["accessibility", "disability", "mobility"]},
+    {"key": "thermometer", "subject": "a glass thermometer standing upright with a round bulb at the bottom and short lines up its side, no letters, no numbers, no writing anywhere", "tags": ["temperature", "fever", "sick"]},
+    {"key": "tooth", "subject": "a single shiny tooth", "tags": ["dental", "dentist", "teeth"]},
+    {"key": "spa", "subject": "a stack of two folded towels with two smooth massage stones and a small lit candle on top", "tags": ["wellness", "relax", "calm"]}
+  ]
+}

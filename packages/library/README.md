@@ -1,6 +1,6 @@
 # @betaversion/icons
 
-**335 recolourable 3D and flat SVG icons that take any two brand colours.** Part of [BetaIcons](https://betaversionio.github.io/icons/).
+**500+ recolourable 3D and flat SVG icons that take any two brand colours.** Part of [BetaIcons](https://betaversionio.github.io/icons/).
 
 <p>
 <img src="https://raw.githubusercontent.com/betaversionio/icons/main/packages/library/svg/essentials/settings.svg" width="48" alt="">

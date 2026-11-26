@@ -1,0 +1,26 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Food & Drink",
+  "description": "Meals, snacks and drinks.",
+  "style": "3d",
+  "icons": [
+    {"key": "restaurant", "subject": "a plate with a fork and a knife on each side", "tags": ["dining", "eat", "meal"]},
+    {"key": "coffee", "subject": "a coffee cup on a saucer with steam rising from it", "tags": ["cafe", "drink", "cup"]},
+    {"key": "bubble-tea", "subject": "a tall cup of bubble tea with a wide straw and tapioca pearls", "tags": ["boba", "drink", "tea"]},
+    {"key": "pizza", "subject": "a slice of pizza with round toppings", "tags": ["fast food", "slice", "italian"]},
+    {"key": "hamburger", "subject": "a hamburger with a bun, a patty and lettuce", "tags": ["burger", "fast food", "sandwich"]},
+    {"key": "cake", "subject": "a round layered birthday cake with three candles on top", "tags": ["birthday", "dessert", "celebration"]},
+    {"key": "ice-cream", "subject": "an ice cream cone with two scoops", "tags": ["dessert", "sweet", "summer"]},
+    {"key": "donut", "subject": "a round donut with icing and sprinkles", "tags": ["doughnut", "sweet", "snack"]},
+    {"key": "apple", "subject": "a shiny apple with a leaf on its stem", "tags": ["fruit", "healthy", "snack"]},
+    {"key": "vegetables", "subject": "a carrot, a broccoli floret and a tomato together", "tags": ["veggies", "healthy", "produce"]},
+    {"key": "bread", "subject": "a loaf of bread with one slice cut off beside it", "tags": ["bakery", "loaf", "breakfast"]},
+    {"key": "milk", "subject": "a milk carton beside a full glass of milk, no letters, no numbers, no writing anywhere", "tags": ["dairy", "drink", "breakfast"]},
+    {"key": "wine", "subject": "a wine bottle beside a wine glass", "tags": ["drink", "bar", "celebration"]},
+    {"key": "cocktail", "subject": "a cocktail glass with a slice of fruit and a small umbrella", "tags": ["drink", "bar", "party"]},
+    {"key": "takeout", "subject": "a folded takeout noodle box with chopsticks sticking out", "tags": ["take away", "delivery", "noodles"]},
+    {"key": "cooking", "subject": "a frying pan with a fried egg in it", "tags": ["cook", "kitchen", "recipe"]},
+    {"key": "honey", "subject": "a glass honey jar with a cloth lid tied with string and a wooden honey dipper leaning against it", "tags": ["sweet", "bee", "jar"]},
+    {"key": "bento", "subject": "an open bento lunch box with rice and food in compartments", "tags": ["lunch box", "meal", "tiffin"]}
+  ]
+}

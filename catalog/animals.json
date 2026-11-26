@@ -1,0 +1,22 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Animals",
+  "description": "Pets and animals.",
+  "style": "3d",
+  "icons": [
+    {"key": "dog", "subject": "a friendly sitting dog with floppy ears", "tags": ["pet", "puppy", "canine"]},
+    {"key": "cat", "subject": "a cat face with two pointy ears, round eyes, a small nose and whiskers", "tags": ["pet", "kitten", "feline"]},
+    {"key": "bird", "subject": "a small round songbird perched on a twig", "tags": ["bird", "tweet", "nature"]},
+    {"key": "fish", "subject": "a round fish with a tail fin", "tags": ["fish", "sea", "aquarium"]},
+    {"key": "paw-print", "subject": "a single animal paw print with four toe pads", "tags": ["pets", "paw", "animal"]},
+    {"key": "horse", "subject": "a horse standing side on", "tags": ["horse", "pony", "ride"]},
+    {"key": "cow", "subject": "a cow standing side on with horns and spots", "tags": ["cattle", "farm", "dairy"]},
+    {"key": "pig", "subject": "a round pig with a curly tail", "tags": ["farm", "pig", "piggy"]},
+    {"key": "rabbit", "subject": "a sitting rabbit with long ears", "tags": ["bunny", "pet", "easter"]},
+    {"key": "owl", "subject": "a round owl with big eyes sitting on a branch", "tags": ["owl", "wisdom", "night"]},
+    {"key": "butterfly", "subject": "a butterfly with open wings", "tags": ["insect", "spring", "garden"]},
+    {"key": "bee", "subject": "a cute round bumblebee seen from the side with striped body, two see-through wings and a small stinger", "tags": ["insect", "honey", "pollinate"]},
+    {"key": "turtle", "subject": "a turtle with a domed shell", "tags": ["tortoise", "slow", "sea"]},
+    {"key": "ladybug", "subject": "a round ladybird beetle with spots on its shell", "tags": ["ladybird", "insect", "beetle"]}
+  ]
+}

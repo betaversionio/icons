@@ -1,0 +1,24 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Sports & Games",
+  "description": "Sports, fitness and games.",
+  "style": "3d",
+  "icons": [
+    {"key": "soccer", "subject": "a soccer ball", "tags": ["football", "ball", "goal"]},
+    {"key": "basketball", "subject": "a basketball beside a hoop", "tags": ["ball", "hoop", "court"]},
+    {"key": "cricket", "subject": "a cricket bat and a cricket ball beside a set of stumps", "tags": ["bat", "ball", "wicket"]},
+    {"key": "american-football", "subject": "an american football", "tags": ["rugby ball", "nfl", "sport"]},
+    {"key": "tennis", "subject": "a tennis racket with a tennis ball", "tags": ["racket", "ball", "court"]},
+    {"key": "golf", "subject": "a golf flag on a pin standing in a hole on a small patch of grass, with a golf ball beside the hole", "tags": ["golf", "club", "course"]},
+    {"key": "ice-hockey", "subject": "an ice hockey stick and a puck", "tags": ["hockey", "puck", "ice"]},
+    {"key": "billiards", "subject": "the corner of a billiard table with two balls on it and a cue stick resting on the edge", "tags": ["pool", "snooker", "cue"]},
+    {"key": "dice", "subject": "two rolling dice with round dots clearly on every face", "tags": ["game", "luck", "roll"]},
+    {"key": "game-controller", "subject": "a game controller with a d-pad and round buttons", "tags": ["gaming", "console", "play"]},
+    {"key": "playing-cards", "subject": "two playing cards fanned out showing a heart and a spade, no letters, no numbers, no writing anywhere", "tags": ["cards", "poker", "casino"]},
+    {"key": "chess", "subject": "a chess king and a chess knight piece", "tags": ["chess", "strategy", "board game"]},
+    {"key": "archery", "subject": "a bow with an arrow ready to shoot at a round target", "tags": ["bow", "arrow", "target"]},
+    {"key": "running-shoe", "subject": "a running sneaker", "tags": ["shoe", "run", "fitness"]},
+    {"key": "dumbbell", "subject": "a dumbbell", "tags": ["gym", "weights", "fitness"]},
+    {"key": "skateboard", "subject": "a skateboard seen from the side", "tags": ["skate", "board", "street"]}
+  ]
+}

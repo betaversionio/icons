@@ -1,0 +1,22 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Shopping",
+  "description": "Stores, carts, deliveries and paying.",
+  "style": "3d",
+  "icons": [
+    {"key": "cart", "subject": "a shopping cart with a few boxes inside it", "tags": ["shopping cart", "buy", "checkout"]},
+    {"key": "bag", "subject": "a paper shopping bag with two rope handles, no letters, no numbers, no writing anywhere", "tags": ["shopping bag", "purchase", "retail"]},
+    {"key": "storefront", "subject": "a small shop front with a striped awning and a big window, no letters, no numbers, no writing anywhere", "tags": ["store", "shop", "retail"]},
+    {"key": "basket", "subject": "a woven shopping basket with a handle, holding a baguette and an apple", "tags": ["groceries", "market", "shopping"]},
+    {"key": "price-tag", "subject": "a price tag with a round hole and a string loop, no letters, no numbers, no writing anywhere", "tags": ["price", "label", "sale"]},
+    {"key": "gift", "subject": "a wrapped gift box with a ribbon and a big bow on top", "tags": ["present", "reward", "surprise"]},
+    {"key": "delivery-truck", "subject": "a delivery van with a box on its side and rounded wheels, no letters, no numbers, no writing anywhere", "tags": ["shipping", "delivery", "logistics"]},
+    {"key": "delivery-scooter", "subject": "a delivery scooter with a box on the back seat", "tags": ["food delivery", "courier", "dispatch"]},
+    {"key": "package", "subject": "a closed cardboard parcel box with tape across the top", "tags": ["parcel", "box", "order"]},
+    {"key": "barcode", "subject": "a barcode label with thick and thin vertical bars on a small card, no letters, no numbers, no writing anywhere", "tags": ["scan", "product", "sku"]},
+    {"key": "banknote", "subject": "three paper banknotes fanned out, each with a round emblem in the middle, no letters, no numbers, no writing anywhere", "tags": ["cash", "money", "bills"]},
+    {"key": "currency-exchange", "subject": "two round coins with two curved arrows going around them in a circle, no letters, no numbers, no writing anywhere", "tags": ["exchange", "convert", "forex"]},
+    {"key": "atm", "subject": "an atm cash machine with a screen, a keypad and a banknote coming out, no letters, no numbers, no writing anywhere", "tags": ["cash machine", "withdraw", "bank"]},
+    {"key": "contactless", "subject": "a credit card with three curved signal waves beside it, no letters, no numbers, no writing anywhere", "tags": ["tap to pay", "nfc", "payment"]}
+  ]
+}

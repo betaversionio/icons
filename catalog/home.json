@@ -1,0 +1,25 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Home",
+  "description": "Rooms, furniture and household things.",
+  "style": "3d",
+  "icons": [
+    {"key": "house", "subject": "a small house with a pitched roof, a door and two windows", "tags": ["home", "residence", "property"]},
+    {"key": "apartment", "subject": "a tall apartment building with rows of windows", "tags": ["building", "flat", "residence"]},
+    {"key": "door", "subject": "a closed front door with a round knob, slightly open", "tags": ["entrance", "exit", "room"]},
+    {"key": "window", "subject": "a window with four panes and open curtains", "tags": ["glass", "view", "room"]},
+    {"key": "bed", "subject": "a double bed with two pillows and a blanket", "tags": ["sleep", "bedroom", "rest"]},
+    {"key": "sofa", "subject": "a three-seat sofa with cushions", "tags": ["couch", "living room", "furniture"]},
+    {"key": "chair", "subject": "a simple wooden chair", "tags": ["seat", "furniture", "dining"]},
+    {"key": "lamp", "subject": "a table lamp with a round shade and a glowing bulb", "tags": ["light", "desk lamp", "bedside"]},
+    {"key": "potted-plant", "subject": "a leafy plant in a round pot", "tags": ["plant", "decor", "indoor"]},
+    {"key": "candle", "subject": "a thick pillar candle with a tall flame on top and a little melted wax dripping down its side", "tags": ["light", "flame", "calm"]},
+    {"key": "thermostat", "subject": "a round wall thermostat with a ring around its edge and a small flame symbol in the middle, no letters, no numbers, no writing anywhere", "tags": ["temperature", "heating", "climate"]},
+    {"key": "washing-machine", "subject": "a front-loading washing machine with a round door", "tags": ["laundry", "washer", "clothes"]},
+    {"key": "broom", "subject": "a broom and a dustpan", "tags": ["cleaning", "sweep", "chores"]},
+    {"key": "stove", "subject": "a kitchen stove with four burners and an oven door", "tags": ["kitchen", "cooking", "oven"]},
+    {"key": "television", "subject": "a flat television on a small stand with a blank screen, no letters, no numbers, no writing anywhere", "tags": ["tv", "screen", "watch"]},
+    {"key": "plug", "subject": "an electric plug with two metal prongs at the end of a curly cable", "tags": ["power", "electricity", "socket"]},
+    {"key": "mailbox", "subject": "a mailbox on a post with its flag raised, no letters, no numbers, no writing anywhere", "tags": ["mail", "post", "letters"]}
+  ]
+}
