@@ -1,0 +1,15 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Files",
+  "description": "Document and file types.",
+  "style": "3d",
+  "icons": [
+    { "key": "pdf", "subject": "a single upright sheet of paper with a folded top right corner, a thick horizontal band across its lower half and a small round seal, no letters, no numbers, no writing anywhere", "tags": ["document", "acrobat"] },
+    { "key": "document", "subject": "a sheet of paper with a folded top corner and a pencil lying diagonally across it, no letters, no writing anywhere", "tags": ["word", "doc", "write", "text"] },
+    { "key": "spreadsheet", "subject": "a sheet of paper with a folded top corner showing a grid of square table cells and a tiny bar chart, no letters, no numbers", "tags": ["excel", "sheet", "table", "csv"] },
+    { "key": "slides", "subject": "a presentation board on a small easel stand showing a pie chart", "tags": ["powerpoint", "presentation", "deck"] },
+    { "key": "archive", "subject": "a closed cardboard box with a metal zipper running across its lid", "tags": ["zip", "compressed", "box"] },
+    { "key": "audio", "subject": "a pair of headphones next to a large music note", "tags": ["music", "sound", "mp3"] },
+    { "key": "file", "subject": "a plain sheet of paper with a folded top corner and a paperclip, no letters, no writing anywhere", "tags": ["generic", "attachment"] }
+  ]
+}

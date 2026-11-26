@@ -1,0 +1,18 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Devices",
+  "description": "Computers, phones and gadgets.",
+  "style": "3d",
+  "icons": [
+    {"key": "laptop", "subject": "an open laptop with a blank screen, no letters, no numbers, no writing anywhere", "tags": ["computer", "notebook", "pc"]},
+    {"key": "desktop", "subject": "a desktop monitor on a stand with a keyboard in front of it, no letters, no numbers, no writing anywhere", "tags": ["computer", "monitor", "pc"]},
+    {"key": "smartphone", "subject": "a modern smartphone standing upright with a blank screen, no letters, no numbers, no writing anywhere", "tags": ["mobile", "phone", "device"]},
+    {"key": "tablet", "subject": "a tablet computer tilted on a small stand with a blank screen, no letters, no numbers, no writing anywhere", "tags": ["ipad", "device", "screen"]},
+    {"key": "smartwatch", "subject": "a smartwatch with a square face and a rubber strap, no letters, no numbers, no writing anywhere", "tags": ["watch", "wearable", "fitness"]},
+    {"key": "keyboard", "subject": "a computer keyboard seen at an angle with rows of blank keys, no letters, no numbers, no writing anywhere", "tags": ["typing", "input", "keys"]},
+    {"key": "mouse", "subject": "a computer mouse with a scroll wheel", "tags": ["click", "pointer", "input"]},
+    {"key": "webcam", "subject": "a round webcam with a big lens sitting on a small clip stand", "tags": ["camera", "video", "meeting"]},
+    {"key": "router", "subject": "a wifi router box with two antennas sticking up", "tags": ["wifi", "internet", "network"]},
+    {"key": "battery", "subject": "a chunky battery lying on its side with a lightning bolt on it", "tags": ["power", "charge", "energy"]}
+  ]
+}

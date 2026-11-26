@@ -1,0 +1,46 @@
+{
+  "name": "@betaversion/icons",
+  "version": "0.1.0",
+  "description": "Recolourable 3D and flat SVG icons: 335 icons in 30 categories that take any two brand colours through CSS variables.",
+  "keywords": [
+    "icons",
+    "3d icons",
+    "svg icons",
+    "flat icons",
+    "recolourable",
+    "icon library",
+    "betaicons",
+    "svg",
+    "css variables"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/betaversionio/icons.git",
+    "directory": "packages/library"
+  },
+  "homepage": "https://betaversionio.github.io/icons/",
+  "bugs": {
+    "url": "https://github.com/betaversionio/icons/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./manifest.json": "./dist/manifest.json",
+    "./svg/*": "./svg/*"
+  },
+  "files": [
+    "dist",
+    "svg/**/*.svg"
+  ],
+  "scripts": {
+    "build": "node scripts/build.ts"
+  },
+  "sideEffects": false
+}

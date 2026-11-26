@@ -1,0 +1,54 @@
+{
+  "name": "@betaversion/icons-react",
+  "version": "0.1.0",
+  "description": "Recolourable 3D and flat icons as React components, e.g. <WeatherRain primary=\"#7C3AED\" variant=\"flat\" />.",
+  "keywords": [
+    "icons",
+    "3d icons",
+    "svg icons",
+    "flat icons",
+    "recolourable",
+    "icon library",
+    "betaicons",
+    "react",
+    "react icons",
+    "react component"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/betaversionio/icons.git",
+    "directory": "packages/react"
+  },
+  "homepage": "https://betaversionio.github.io/icons/",
+  "bugs": {
+    "url": "https://github.com/betaversionio/icons/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "node scripts/build.ts",
+    "type-check": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@betaversion/icons": "workspace:*",
+    "@types/react": "^19.3.1",
+    "react": "19.3.0",
+    "typescript": "^7.0.2"
+  }
+}

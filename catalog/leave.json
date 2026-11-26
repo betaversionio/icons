@@ -1,0 +1,19 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Leave",
+  "description": "Types of leave and time off.",
+  "style": "3d",
+  "icons": [
+    {"key":"sick","subject":"a thermometer and a pill capsule with a small medical cross badge","tags":["sick"]},
+    {"key":"casual","subject":"a coffee cup beside a small desk calendar with a check mark","tags":["casual"]},
+    {"key":"earned","subject":"a desk calendar with a big star badge and two coins","tags":["earned"]},
+    {"key":"parental","subject":"a baby pram stroller with a hood and four wheels","tags":["parental"]},
+    {"key":"family","subject":"a small house with a big heart on its front","tags":["family"]},
+    {"key":"travel","subject":"a suitcase with a small airplane above it","tags":["travel"]},
+    {"key":"emergency","subject":"a ringing alarm clock with a big exclamation mark badge","tags":["emergency"]},
+    {"key":"bereavement","subject":"a single lily flower in a small vase","tags":["bereavement"]},
+    {"key":"festival","subject":"a traditional indian oil lamp diya with a flame on a small plate","tags":["festival"]},
+    {"key":"study","subject":"a graduation cap resting on a stack of two books","tags":["study"]},
+    {"key":"other","subject":"an envelope with a small calendar page sticking out of it","tags":["other"]}
+  ]
+}

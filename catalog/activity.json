@@ -1,0 +1,12 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Activity",
+  "description": "Recent activity in a dashboard.",
+  "style": "3d",
+  "icons": [
+    {"key":"admission","subject":"a student figure with a backpack standing at an open school gate with a small star badge above, no letters, no numbers, no writing anywhere","tags":["admission"]},
+    {"key":"payment","subject":"a stack of plain coins with a paper receipt and a round check mark badge, no letters, no numbers, no writing anywhere","tags":["payment"],"locked":true},
+    {"key":"staff","subject":"a teacher figure holding a book next to a round badge with a person silhouette","tags":["staff"]},
+    {"key":"activity","subject":"a small clipboard with a pulse line and an alarm clock beside it, no letters, no numbers, no writing anywhere","tags":["activity"]}
+  ]
+}

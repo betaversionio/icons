@@ -1,0 +1,16 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Library",
+  "description": "Books, borrowing and returns.",
+  "style": "3d",
+  "icons": [
+    {"key":"books","subject":"a neat stack of three closed hardcover books with a bookmark ribbon","tags":["books"]},
+    {"key":"category","subject":"a small wooden bookshelf with a row of upright books and one leaning book","tags":["category"]},
+    {"key":"issue","subject":"an open hardcover book with a bold arrow pointing out to the right","tags":["issue"]},
+    {"key":"return","subject":"a closed hardcover book with a curved arrow looping back into a book drop box","tags":["return"]},
+    {"key":"overdue","subject":"a closed hardcover book beside an alarm clock with an exclamation mark badge","tags":["overdue"]},
+    {"key":"lost","subject":"a closed hardcover book with a large question mark badge and a magnifying glass","tags":["lost"]},
+    {"key":"catalog","subject":"a card catalog drawer cabinet with one drawer pulled open showing index cards, no letters, no numbers, no writing anywhere","tags":["catalog"]},
+    {"key":"reader","subject":"a student figure sitting and reading an open book","tags":["reader"]}
+  ]
+}

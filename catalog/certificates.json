@@ -1,0 +1,18 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Certificates",
+  "description": "Certificates, documents and ID cards.",
+  "style": "3d",
+  "icons": [
+    {"key":"transfer","subject":"a rolled paper certificate with a red wax seal next to a small school building and an arrow pointing away","tags":["transfer"]},
+    {"key":"bonafide","subject":"an official paper certificate with a round stamp seal and a small graduation cap on top","tags":["bonafide"]},
+    {"key":"character","subject":"a paper certificate with a big star badge and a heart shaped medal","tags":["character"]},
+    {"key":"promotion","subject":"a paper certificate with a bold upward arrow and a stack of three steps","tags":["promotion"]},
+    {"key":"achievement","subject":"a golden trophy cup beside a ribbon rosette award badge","tags":["achievement"]},
+    {"key":"participation","subject":"a round medal hanging on a ribbon beside a certificate scroll","tags":["participation"]},
+    {"key":"custom","subject":"a blank certificate paper with a ribbon seal and a pencil","tags":["custom"]},
+    {"key":"idcard","subject":"a student identity card on a lanyard strap showing a portrait photo square and lines","tags":["idcard"]},
+    {"key":"staffcard","subject":"an employee identity badge card on a clip showing a portrait photo square and a small barcode","tags":["staffcard"]},
+    {"key":"verify","subject":"a shield with a check mark in front of a QR code card","tags":["verify"]}
+  ]
+}

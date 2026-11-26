@@ -1,0 +1,17 @@
+{
+  "$schema": "./_schema.json",
+  "title": "HR & Payroll",
+  "description": "Staff, salaries and payroll.",
+  "style": "3d",
+  "icons": [
+    {"key":"payroll","subject":"a stack of banknotes and coins beside a small desk calendar with a check mark","tags":["payroll"]},
+    {"key":"payslip","subject":"a salary slip paper with a rupee coin badge and a few lines","tags":["payslip"],"locked":true},
+    {"key":"salary","subject":"a wallet with banknotes sticking out and a coin","tags":["salary"]},
+    {"key":"bank","subject":"a classical bank building with an arrow pointing to a stack of coins","tags":["bank"]},
+    {"key":"people","subject":"a group of four staff figures standing together with an id badge","tags":["people"]},
+    {"key":"birthday","subject":"a small birthday cake with one candle and a gift box","tags":["birthday"]},
+    {"key":"anniversary","subject":"a trophy cup with a star badge and a small calendar","tags":["anniversary"]},
+    {"key":"joiner","subject":"a staff figure with a plus badge walking through an open door","tags":["joiner"]},
+    {"key":"leaver","subject":"a staff figure with a briefcase waving goodbye at an open door","tags":["leaver"]}
+  ]
+}

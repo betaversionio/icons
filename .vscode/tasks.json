@@ -1,0 +1,153 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    // ───────────── Dev ─────────────
+    {
+      "label": "dev",
+      "detail": "Library build + website · http://localhost:3005",
+      "icon": { "id": "rocket", "color": "terminal.ansiMagenta" },
+      "type": "shell",
+      "command": "pnpm dev",
+      "isBackground": true,
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated", "showReuseMessage": false, "clear": true },
+      "problemMatcher": {
+        "owner": "icons-web",
+        "pattern": { "regexp": "^__never_matches__$" },
+        "background": { "activeBegins": true, "beginsPattern": "Next\\.js|Compiling", "endsPattern": "Ready in|Compiled" }
+      }
+    },
+    {
+      "label": "build",
+      "detail": "turbo build: library manifest + website",
+      "icon": { "id": "package", "color": "terminal.ansiBlue" },
+      "type": "shell",
+      "command": "pnpm build",
+      "group": "build",
+      "presentation": { "reveal": "always", "panel": "shared", "clear": true },
+      "problemMatcher": ["$tsc"]
+    },
+    {
+      "label": "library: build",
+      "detail": "Rebuild packages/library/dist after adding or picking icons",
+      "icon": { "id": "library", "color": "terminal.ansiBlue" },
+      "type": "shell",
+      "command": "pnpm --filter @betaversion/icons build",
+      "presentation": { "reveal": "always", "panel": "shared", "clear": true },
+      "problemMatcher": []
+    },
+
+    // ───────────── Checks ─────────────
+    {
+      "label": "type-check",
+      "icon": { "id": "check", "color": "terminal.ansiGreen" },
+      "type": "shell",
+      "command": "pnpm type-check",
+      "group": "test",
+      "presentation": { "reveal": "always", "panel": "shared", "clear": true },
+      "problemMatcher": ["$tsc"]
+    },
+    {
+      "label": "lint",
+      "icon": { "id": "checklist", "color": "terminal.ansiGreen" },
+      "type": "shell",
+      "command": "pnpm lint",
+      "group": "test",
+      "presentation": { "reveal": "always", "panel": "shared", "clear": true },
+      "problemMatcher": ["$eslint-stylish"]
+    },
+
+    // ───────────── Icons (pnpm icons …) ─────────────
+    {
+      "label": "icons: list",
+      "detail": "Sets, counts and what's missing",
+      "icon": { "id": "list-unordered", "color": "terminal.ansiYellow" },
+      "type": "shell",
+      "command": "pnpm -s icons list",
+      "presentation": { "reveal": "always", "panel": "shared", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "icons: doctor",
+      "detail": "Check mflux + uv are installed and the catalog is valid",
+      "icon": { "id": "pulse", "color": "terminal.ansiYellow" },
+      "type": "shell",
+      "command": "pnpm -s icons doctor",
+      "presentation": { "reveal": "always", "panel": "shared", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "icons: new set",
+      "detail": "Create catalog/<set>.json",
+      "icon": { "id": "new-file", "color": "terminal.ansiYellow" },
+      "type": "shell",
+      "command": "pnpm -s icons new ${input:set} --title '${input:title}' --style ${input:style}",
+      "presentation": { "reveal": "always", "panel": "shared", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "icons: generate missing",
+      "detail": "Draw every icon in a set that has no SVG yet (~10 s each), straight into the library",
+      "icon": { "id": "sparkle", "color": "terminal.ansiMagenta" },
+      "type": "shell",
+      "command": "pnpm -s icons gen ${input:setOrAll} && pnpm --filter @betaversion/icons build",
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "icons: draft variants",
+      "detail": "N drafts per icon into .cache/variants, then opens the review page",
+      "icon": { "id": "sparkle", "color": "terminal.ansiMagenta" },
+      "type": "shell",
+      "command": "pnpm -s icons gen ${input:set} ${input:keys} --variants ${input:variants} && open .cache/variants/review.html",
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "icons: open review",
+      "detail": "Rebuild and open .cache/variants/review.html",
+      "icon": { "id": "eye", "color": "terminal.ansiCyan" },
+      "type": "shell",
+      "command": "pnpm -s icons review && open .cache/variants/review.html",
+      "presentation": { "reveal": "silent", "panel": "shared", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "icons: pick variant",
+      "detail": "Keep one draft (the seed is shown under it on the review page)",
+      "icon": { "id": "pass", "color": "terminal.ansiCyan" },
+      "type": "shell",
+      "command": "pnpm -s icons pick ${input:set} ${input:key} ${input:seed}",
+      "presentation": { "reveal": "always", "panel": "shared", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "icons: retrace",
+      "detail": "Re-trace kept renders after changing a tracer (no model)",
+      "icon": { "id": "refresh", "color": "terminal.ansiCyan" },
+      "type": "shell",
+      "command": "pnpm -s icons retrace ${input:setOrAll} && pnpm --filter @betaversion/icons build",
+      "presentation": { "reveal": "always", "panel": "shared", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "icons: clean drafts",
+      "detail": "Drop unpicked variants from .cache/variants",
+      "icon": { "id": "trash", "color": "terminal.ansiRed" },
+      "type": "shell",
+      "command": "pnpm -s icons clean",
+      "presentation": { "reveal": "always", "panel": "shared", "clear": true },
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    { "id": "set", "type": "promptString", "description": "Set id (a file name in catalog/, e.g. weather)" },
+    { "id": "setOrAll", "type": "promptString", "description": "Set id, or 'all'", "default": "all" },
+    { "id": "key", "type": "promptString", "description": "Icon key (e.g. partly-cloudy)" },
+    { "id": "keys", "type": "promptString", "description": "Icon keys, space-separated (empty = every icon in the set)", "default": "" },
+    { "id": "seed", "type": "promptString", "description": "Seed of the draft to keep (shown on the review page)" },
+    { "id": "variants", "type": "promptString", "description": "Drafts per icon", "default": "4" },
+    { "id": "title", "type": "promptString", "description": "Set title shown on the website" },
+    { "id": "style", "type": "pickString", "description": "Icon style", "options": ["3d", "flat"], "default": "3d" }
+  ]
+}

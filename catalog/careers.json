@@ -1,0 +1,14 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Careers",
+  "description": "Jobs, hiring and growth.",
+  "style": "3d",
+  "icons": [
+    {"key": "job", "subject": "a closed briefcase with a round check mark badge", "tags": ["work", "position", "employment"]},
+    {"key": "hiring", "subject": "a megaphone beside a simple person bust", "tags": ["recruit", "vacancy", "we are hiring"]},
+    {"key": "interview", "subject": "two simple person busts facing each other across a small table", "tags": ["meeting", "conversation", "hiring"]},
+    {"key": "skills", "subject": "a toolbox with a wrench and a pencil sticking out of it", "tags": ["abilities", "tech stack", "expertise"]},
+    {"key": "mentor", "subject": "a tall person bust beside a smaller person bust with a light bulb above them", "tags": ["coach", "guide", "learning"]},
+    {"key": "goal", "subject": "a round archery target with an arrow in the centre", "tags": ["target", "objective", "aim"]}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Payments",
+  "description": "Money, cards and subscriptions.",
+  "style": "3d",
+  "icons": [
+    {"key": "wallet", "subject": "a closed leather wallet with a snap strap and a card peeking out of the top, no letters, no numbers, no writing anywhere", "tags": ["purse", "balance", "money"]},
+    {"key": "card", "subject": "a single credit card with a chip, tilted at an angle, no letters, no numbers, no writing anywhere", "tags": ["credit card", "debit", "pay"]},
+    {"key": "coins", "subject": "three stacks of round coins of different heights, no letters, no numbers, no writing anywhere", "tags": ["cash", "money", "savings"]},
+    {"key": "invoice", "subject": "a sheet of paper with a few short bars and a round coin badge at the bottom, no letters, no numbers, no writing anywhere", "tags": ["bill", "receipt", "charge"]},
+    {"key": "subscription", "subject": "a credit card with two curved arrows going around it in a circle, no letters, no numbers, no writing anywhere", "tags": ["recurring", "plan", "renew"]},
+    {"key": "discount", "subject": "a price tag with a round hole and a string loop, no letters, no numbers, no writing anywhere", "tags": ["sale", "offer", "coupon"]},
+    {"key": "refund", "subject": "a round coin with a curved arrow pointing back around it, no letters, no numbers, no writing anywhere", "tags": ["return", "money back", "reverse"]},
+    {"key": "checkout", "subject": "a shopping cart with a box inside it", "tags": ["cart", "buy", "order"]}
+  ]
+}

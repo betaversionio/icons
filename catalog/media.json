@@ -1,0 +1,14 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Media",
+  "description": "Video, audio and streaming.",
+  "style": "3d",
+  "icons": [
+    {"key": "video", "subject": "a rounded video player screen with a big triangular play button, no letters, no numbers, no writing anywhere", "tags": ["play", "movie", "clip"]},
+    {"key": "microphone", "subject": "a podcast microphone on a small stand", "tags": ["mic", "record", "podcast"]},
+    {"key": "speaker", "subject": "a loudspeaker with curved sound waves coming out of it", "tags": ["volume", "sound", "audio"]},
+    {"key": "livestream", "subject": "a smartphone on a small tripod with a round dot on its screen and two curved signal waves beside it, no letters, no numbers, no writing anywhere", "tags": ["live", "stream", "broadcast"]},
+    {"key": "film", "subject": "a movie clapperboard with a roll of film beside it, no letters, no numbers, no writing anywhere", "tags": ["movie", "cinema", "video"]},
+    {"key": "headphones", "subject": "a pair of over-ear headphones", "tags": ["music", "listen", "audio"]}
+  ]
+}

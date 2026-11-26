@@ -1,0 +1,18 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Website",
+  "description": "Building and running a website.",
+  "style": "3d",
+  "icons": [
+    {"key":"public-site","subject":"a browser window with a small school building inside and a globe beside it, no letters, no numbers, no writing anywhere","tags":["public","site"]},
+    {"key":"announcement-bar","subject":"a long horizontal banner ribbon with a small megaphone at one end, no letters, no numbers, no writing anywhere","tags":["announcement","bar"]},
+    {"key":"about","subject":"a small school building with a speech bubble floating above it, no letters, no numbers, no writing anywhere","tags":["about"]},
+    {"key":"principal","subject":"a person in a suit holding a microphone on a small podium","tags":["principal"]},
+    {"key":"numbers","subject":"a bar chart with three rising bars and an upward arrow, no letters, no numbers, no writing anywhere","tags":["numbers"]},
+    {"key":"why-us","subject":"a large star rosette badge with a thumbs up hand beside it","tags":["why","us"]},
+    {"key":"academics","subject":"a stack of books with a graduation cap on top","tags":["academics"]},
+    {"key":"facilities","subject":"a football and a microscope next to a small swimming pool ladder","tags":["facilities"]},
+    {"key":"testimonials","subject":"two speech bubbles, one with a heart and one with a star","tags":["testimonials"]},
+    {"key":"faqs","subject":"a large question mark next to a speech bubble with three dots, no letters, no numbers, no writing anywhere","tags":["faqs"]}
+  ]
+}

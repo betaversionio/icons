@@ -1,0 +1,15 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Empty States",
+  "description": "Screens with nothing to show, errors and finishes.",
+  "style": "3d",
+  "icons": [
+    {"key": "empty-inbox", "subject": "an empty open tray with a small paper plane resting in it", "tags": ["no messages", "inbox zero", "empty"]},
+    {"key": "no-results", "subject": "a magnifying glass over an empty open box", "tags": ["not found", "search", "nothing"]},
+    {"key": "offline", "subject": "a wifi symbol made of three curved arcs above a dot, with a small round badge with a cross on it", "tags": ["no internet", "connection", "disconnected"]},
+    {"key": "maintenance", "subject": "a wrench and a screwdriver crossed over a cog gear", "tags": ["repair", "fixing", "downtime"]},
+    {"key": "access-denied", "subject": "a closed padlock in front of a shield", "tags": ["forbidden", "no permission", "blocked"]},
+    {"key": "coming-soon", "subject": "an hourglass beside a small rocket", "tags": ["soon", "launch", "waiting"]},
+    {"key": "all-done", "subject": "a clipboard with a big check mark and a small party popper, no letters, no numbers, no writing anywhere", "tags": ["complete", "finished", "success"]}
+  ]
+}

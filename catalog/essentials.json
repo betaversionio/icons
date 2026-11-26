@@ -1,0 +1,31 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Essentials",
+  "description": "Everyday actions and interface icons.",
+  "style": "3d",
+  "icons": [
+    {"key": "add", "subject": "a rounded square tile with a thick plus sign on it", "tags": ["plus", "create", "new"]},
+    {"key": "edit", "subject": "a pencil writing on a small square note pad, no letters, no numbers, no writing anywhere", "tags": ["pencil", "write", "modify"]},
+    {"key": "delete", "subject": "a trash bin with its lid lifted open", "tags": ["trash", "remove", "bin"]},
+    {"key": "search", "subject": "a round magnifying glass with a thick handle", "tags": ["find", "magnifier", "lookup"]},
+    {"key": "settings", "subject": "a large cog gear with a smaller cog gear beside it", "tags": ["gear", "preferences", "config"]},
+    {"key": "profile", "subject": "a simple person bust, a round head above rounded shoulders, inside a rounded square badge", "tags": ["user", "account", "avatar"]},
+    {"key": "lock", "subject": "a closed padlock with a thick round shackle and a keyhole", "tags": ["secure", "private", "locked"]},
+    {"key": "key", "subject": "a single old-fashioned key with a round bow", "tags": ["password", "access", "unlock"]},
+    {"key": "logout", "subject": "an open door with an arrow pointing out of it to the right", "tags": ["sign out", "exit", "leave"]},
+    {"key": "dashboard", "subject": "a tablet screen showing four rounded tiles in a grid and a small bar chart, no letters, no numbers, no writing anywhere", "tags": ["home", "overview", "panel"]},
+    {"key": "star", "subject": "a single chunky five-pointed star", "tags": ["favourite", "rating", "featured"]},
+    {"key": "like", "subject": "a thumbs up hand", "tags": ["thumbs up", "approve", "good"]},
+    {"key": "bookmark", "subject": "a bookmark ribbon with a notched bottom standing upright", "tags": ["save", "saved", "later"]},
+    {"key": "share", "subject": "three round dots joined by two lines in a sideways V shape", "tags": ["send", "network", "social"]},
+    {"key": "link", "subject": "two interlocking chain links", "tags": ["url", "chain", "connect"]},
+    {"key": "download", "subject": "a thick arrow pointing down into an open tray", "tags": ["save", "export", "get"]},
+    {"key": "upload", "subject": "a thick arrow pointing up out of an open tray", "tags": ["import", "send", "attach"]},
+    {"key": "print", "subject": "a desktop printer with a sheet of paper coming out of the top, no letters, no numbers, no writing anywhere", "tags": ["printer", "paper", "office"]},
+    {"key": "camera", "subject": "a compact photo camera with a big round lens and a flash on top", "tags": ["photo", "picture", "capture"]},
+    {"key": "clock", "subject": "a round alarm clock with two bells on top", "tags": ["time", "alarm", "schedule"]},
+    {"key": "warning", "subject": "a rounded triangle sign with an exclamation mark", "tags": ["alert", "caution", "danger"]},
+    {"key": "success", "subject": "a round badge with a thick check mark", "tags": ["done", "check", "approved"]},
+    {"key": "help", "subject": "a round speech bubble with a question mark", "tags": ["question", "faq", "support"]}
+  ]
+}

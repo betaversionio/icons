@@ -1,0 +1,14 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Weather",
+  "description": "Forecast and weather conditions.",
+  "style": "3d",
+  "icons": [
+    { "key": "sunny", "subject": "a round sun with short thick rays", "tags": ["sun", "clear", "day"] },
+    { "key": "cloudy", "subject": "two puffy rounded clouds overlapping", "tags": ["clouds", "overcast"] },
+    { "key": "rain", "subject": "a puffy cloud with three teardrop raindrops falling below it", "tags": ["rainy", "shower", "monsoon"] },
+    { "key": "storm", "subject": "a dark puffy cloud with a zigzag lightning bolt below it", "tags": ["thunder", "lightning"] },
+    { "key": "snow", "subject": "a puffy cloud with three small six-pointed snowflakes below it", "tags": ["snowy", "winter", "cold"] },
+    { "key": "partly-cloudy", "subject": "a round sun half hidden behind a puffy cloud", "tags": ["sun", "cloud", "mixed"] }
+  ]
+}

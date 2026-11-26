@@ -1,0 +1,31 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Developer",
+  "description": "Code, tools and a developer's online presence.",
+  "style": "3d",
+  "icons": [
+    {"key": "code", "subject": "two thick chevron arrows side by side, the left one pointing left and the right one pointing right, with a short thick diagonal bar between them, no letters, no numbers, no writing anywhere", "tags": ["source", "programming", "html"]},
+    {"key": "terminal", "subject": "a small dark console window with a thick right-pointing chevron and a short flat bar beside it on its screen, no mouse pointer, no letters, no numbers, no writing anywhere", "tags": ["console", "shell", "command line"]},
+    {"key": "git-branch", "subject": "three round nodes joined by lines where one line branches off to the side", "tags": ["git", "version control", "merge"]},
+    {"key": "bug", "subject": "a round ladybird-like beetle with six legs and two antennae", "tags": ["issue", "error", "debug"]},
+    {"key": "api", "subject": "two puzzle pieces slotting together", "tags": ["integration", "connect", "plugin"]},
+    {"key": "database", "subject": "a stack of three thick round discs like a cylinder", "tags": ["storage", "sql", "data"]},
+    {"key": "server", "subject": "a stack of two rack server boxes with small round lights", "tags": ["hosting", "backend", "infrastructure"]},
+    {"key": "cloud", "subject": "a puffy cloud with a small upward arrow on it", "tags": ["hosting", "upload", "sync"]},
+    {"key": "deploy", "subject": "a small rocket taking off with a puff of smoke below it", "tags": ["launch", "ship", "release"]},
+    {"key": "portfolio", "subject": "a laptop showing a picture card and a round profile badge on its screen, no letters, no numbers, no writing anywhere", "tags": ["website", "showcase", "work"]},
+    {"key": "resume", "subject": "a sheet of paper with a round profile picture at the top and a few short bars, no letters, no numbers, no writing anywhere", "tags": ["cv", "career", "document"]},
+    {"key": "blog", "subject": "an open notebook with a fountain pen lying on it, no letters, no numbers, no writing anywhere", "tags": ["writing", "article", "post"]},
+    {"key": "project", "subject": "a folder with a small wrench and gear sticking out of it", "tags": ["repository", "work", "build"]},
+    {"key": "collaboration", "subject": "two simple person busts side by side with a small puzzle piece between them", "tags": ["team", "pair", "contributors"]},
+    {"key": "analytics", "subject": "a bar chart with three bars and a line graph rising over them", "tags": ["stats", "insights", "visitors"]},
+    {"key": "qr-code", "subject": "a square card covered in a grid of small solid square blocks, with a larger hollow square marker in three of its corners, no letters, no numbers, no writing anywhere", "tags": ["scan", "business card", "share"]},
+    {"key": "pull-request", "subject": "two thick curved arrows that start apart on the left and merge together into one round node on the right", "tags": ["pr", "merge", "git"]},
+    {"key": "release", "subject": "a price tag with a small rocket on it, no letters, no numbers, no writing anywhere", "tags": ["version", "tag", "ship"]},
+    {"key": "docs", "subject": "an open book lying flat with a pair of thick chevron shapes on its pages, no letters, no numbers, no writing anywhere", "tags": ["documentation", "guide", "manual"]},
+    {"key": "webhook", "subject": "a curved hook with a small lightning bolt beside it", "tags": ["event", "callback", "integration"]},
+    {"key": "container", "subject": "a shipping container box with ribbed sides", "tags": ["docker", "package", "deploy"]},
+    {"key": "pipeline", "subject": "three rounded square boxes in a row joined by two thick arrows pointing to the right", "tags": ["ci", "workflow", "automation"]},
+    {"key": "api-key", "subject": "an old-fashioned key with a pair of angle brackets on its bow, no letters, no numbers, no writing anywhere", "tags": ["token", "secret", "access"]}
+  ]
+}

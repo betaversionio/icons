@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Icon set",
+  "type": "object",
+  "required": ["title", "style", "icons"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "title": { "type": "string", "description": "Shown on the website." },
+    "description": { "type": "string" },
+    "style": { "enum": ["3d", "flat"], "description": "Prompt + tracer, see tools/generator/src/styles.ts." },
+    "icons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["key", "subject"],
+        "properties": {
+          "key": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "subject": { "type": "string", "description": "Two or three concrete objects. No words, letters or colours." },
+          "tags": { "type": "array", "items": { "type": "string" } },
+          "locked": { "type": "boolean", "description": "Keep the current SVG: pnpm icons retrace skips it." }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

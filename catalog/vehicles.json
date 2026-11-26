@@ -1,0 +1,16 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Vehicles",
+  "description": "Buses, cars and other transport.",
+  "style": "3d",
+  "icons": [
+    {"key":"bus","subject":"a large school bus seen from the front-left, with windows and wheels","tags":["bus"]},
+    {"key":"mini-bus","subject":"a short minibus seen from the front-left, with windows and wheels","tags":["mini","bus"]},
+    {"key":"van","subject":"a passenger van seen from the front-left, with sliding door and wheels","tags":["van"]},
+    {"key":"tempo-traveller","subject":"a tall passenger tempo traveller van with a raised roof, seen from the front-left","tags":["tempo","traveller"]},
+    {"key":"car","subject":"a small hatchback car seen from the front-left","tags":["car"]},
+    {"key":"auto-rickshaw","subject":"an Indian three-wheeled auto rickshaw with a canopy roof, seen from the front-left","tags":["auto","rickshaw"]},
+    {"key":"e-rickshaw","subject":"a small electric rickshaw with an open passenger cabin and a canopy, seen from the front-left","tags":["e","rickshaw"]},
+    {"key":"jeep","subject":"a rugged jeep with an open frame, seen from the front-left","tags":["jeep"]}
+  ]
+}

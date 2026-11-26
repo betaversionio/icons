@@ -1,0 +1,13 @@
+{
+  "$schema": "./_schema.json",
+  "title": "AI Assistant",
+  "description": "An AI helper and what it can do.",
+  "style": "3d",
+  "icons": [
+    {"key":"assistant","subject":"a friendly round robot head with antenna and a glowing visor, two small four-pointed sparkle stars floating beside it, no letters, no numbers, no writing anywhere","tags":["assistant"]},
+    {"key":"conversations","subject":"two overlapping rounded speech bubbles, one larger behind one smaller, with three dots in the front bubble, no letters, no writing anywhere","tags":["conversations"]},
+    {"key":"invoices","subject":"a small stack of paper bills with a pile of coins in front and a small alarm clock beside them, no letters, no numbers, no writing anywhere","tags":["invoices"]},
+    {"key":"fee-types","subject":"an open wallet with coins spilling out and a price tag hanging on a string, no letters, no numbers, no writing anywhere","tags":["fee","types"]},
+    {"key":"attendance","subject":"a clipboard with three check marks next to a small student figure with a backpack, no letters, no numbers, no writing anywhere","tags":["attendance"]}
+  ]
+}

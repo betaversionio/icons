@@ -1,0 +1,10 @@
+{
+  "name": "@icons/generator",
+  "private": true,
+  "type": "module",
+  "description": "Makes icons: local image model (mflux) → render → traced, recolourable SVG.",
+  "scripts": {
+    "icons": "node src/cli.ts",
+    "type-check": "tsc --noEmit"
+  }
+}

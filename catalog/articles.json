@@ -1,0 +1,10 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Articles",
+  "description": "News and articles.",
+  "style": "3d",
+  "icons": [
+    {"key":"draft","subject":"a sheet of paper with blank lines and a pencil writing on it, no letters, no numbers, no writing anywhere","tags":["draft"]},
+    {"key":"published","subject":"a folded newspaper with a round check mark badge on it, no letters, no numbers, no writing anywhere","tags":["published"],"locked":true}
+  ]
+}

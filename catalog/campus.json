@@ -1,0 +1,20 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Campus",
+  "description": "Life around the school: meals, health, trips and more.",
+  "style": "3d",
+  "icons": [
+    {"key": "canteen", "subject": "a food tray with a bowl, a plate and a spoon", "tags": ["meal", "lunch", "cafeteria"]},
+    {"key": "hostel", "subject": "a two-storey building with a pitched roof, rows of windows, and a single bed standing in front of it", "tags": ["dormitory", "boarding", "residence"]},
+    {"key": "infirmary", "subject": "a first aid kit box with a cross on its lid", "tags": ["medical", "health", "nurse"]},
+    {"key": "uniform", "subject": "a school shirt with a tie on a hanger", "tags": ["dress code", "clothes", "shirt"]},
+    {"key": "lab", "subject": "two laboratory flasks and a test tube in a rack", "tags": ["science", "laboratory", "experiment"]},
+    {"key": "field-trip", "subject": "a small bus beside a map location pin", "tags": ["excursion", "outing", "tour"]},
+    {"key": "report-card", "subject": "an open folder holding a sheet with one big star and three short horizontal bars, no letters, no numbers, no writing anywhere", "tags": ["grades", "results", "marks"]},
+    {"key": "parent-meeting", "subject": "an adult person bust and a child person bust beside a speech bubble", "tags": ["ptm", "parents", "teacher meeting"]},
+    {"key": "survey", "subject": "a clipboard with three round option circles and one of them ticked, no letters, no numbers, no writing anywhere", "tags": ["feedback", "poll", "form"]},
+    {"key": "support-ticket", "subject": "a headset with a microphone resting on a paper ticket stub that has a round notch on each side, no letters, no numbers, no writing anywhere", "tags": ["help desk", "complaint", "support"]},
+    {"key": "expenses", "subject": "a paper bill with a coin and a downward arrow beside it, no letters, no numbers, no writing anywhere", "tags": ["spending", "costs", "outflow"]},
+    {"key": "inventory", "subject": "a stack of cardboard boxes on a small pallet", "tags": ["stock", "supplies", "storage"]}
+  ]
+}

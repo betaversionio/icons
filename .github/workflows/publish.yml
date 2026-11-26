@@ -1,0 +1,72 @@
+# Publishes @betaversion/icons, @betaversion/icons-react and @betaversion/icons-react-native to npm.
+#
+# Release: bump "version" in packages/{library,react,react-native}/package.json (keep them equal),
+# commit, then push a matching tag:   git tag v0.1.0 && git push origin v0.1.0
+# Versions already on npm are skipped, so re-running is safe.
+#
+# Needs the NPM_TOKEN secret (an npm automation token with publish rights to the @betaversion scope).
+name: Publish to npm
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write # npm provenance: links each published version to this workflow run
+
+concurrency:
+  group: npm-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      PACKAGES: packages/library packages/react packages/react-native
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4 # version from package.json "packageManager"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+          registry-url: https://registry.npmjs.org
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Tag matches package versions
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: |
+          tag="${GITHUB_REF_NAME#v}"
+          for dir in $PACKAGES; do
+            version=$(node -p "require('./$dir/package.json').version")
+            if [ "$version" != "$tag" ]; then
+              echo "::error::$dir is $version but the tag is v$tag"
+              exit 1
+            fi
+          done
+
+      # Library first (^build), then the generated React / React Native components; type-checked.
+      - run: pnpm turbo build type-check --filter=@betaversion/icons --filter=@betaversion/icons-react --filter=@betaversion/icons-react-native
+
+      - name: Publish
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/packs"
+          for dir in $PACKAGES; do
+            name=$(node -p "require('./$dir/package.json').name")
+            version=$(node -p "require('./$dir/package.json').version")
+            if npm view "$name@$version" version >/dev/null 2>&1; then
+              echo "↷ $name@$version is already on npm, skipping"
+              continue
+            fi
+            # pnpm pack turns workspace:* into real versions; npm publish adds provenance.
+            tarball=$(cd "$dir" && pnpm pack --pack-destination "$RUNNER_TEMP/packs" | tail -n 1)
+            npm publish "$tarball" --access public --provenance
+            echo "✔ published $name@$version"
+          done

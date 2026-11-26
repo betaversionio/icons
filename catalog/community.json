@@ -1,0 +1,16 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Community",
+  "description": "Reactions, people and what's popular.",
+  "style": "3d",
+  "icons": [
+    {"key": "upvote", "subject": "a thick arrow pointing up on a rounded square tile", "tags": ["vote", "like", "boost"]},
+    {"key": "comment", "subject": "a single rounded speech bubble with three dots inside", "tags": ["reply", "discussion", "chat"]},
+    {"key": "review", "subject": "a speech bubble with a star in it", "tags": ["rating", "feedback", "testimonial"]},
+    {"key": "follow", "subject": "a simple person bust with a round plus badge beside it", "tags": ["add friend", "subscribe", "connect"]},
+    {"key": "community", "subject": "three simple person busts standing together, the middle one taller", "tags": ["people", "group", "members"]},
+    {"key": "trending", "subject": "a flame with an upward arrow beside it", "tags": ["hot", "popular", "fire"]},
+    {"key": "collection", "subject": "three picture cards fanned out on top of each other, no letters, no numbers, no writing anywhere", "tags": ["album", "curated", "set"]},
+    {"key": "badge", "subject": "a round badge with a star and two short ribbons below it", "tags": ["achievement", "award", "verified"]}
+  ]
+}

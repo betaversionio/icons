@@ -1,0 +1,25 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Guides",
+  "description": "Guided tours and everyday admin actions.",
+  "style": "3d",
+  "icons": [
+    {"key":"tours","subject":"a folded paper map with a compass lying on it and a large map pin standing on the map, no letters, no numbers, no writing anywhere","tags":["tours"]},
+    {"key":"quick-tour","subject":"a compass with a pointed needle beside a small telescope on a tripod, no letters, no numbers, no writing anywhere","tags":["quick","tour"]},
+    {"key":"add-student","subject":"a student figure with a backpack next to a large round plus badge","tags":["add","student"]},
+    {"key":"mark-attendance","subject":"a desk calendar with a big check mark badge in front of it, no letters, no numbers, no writing anywhere","tags":["mark","attendance"]},
+    {"key":"collect-fee","subject":"a cash register drawer with plain coins and a paper receipt coming out, no letters, no numbers, no writing anywhere","tags":["collect","fee"]},
+    {"key":"fee-setup","subject":"a stack of plain coins next to a gear and a small clipboard, no letters, no numbers, no writing anywhere","tags":["fee","setup"]},
+    {"key":"add-staff","subject":"a teacher figure holding a book next to a large round plus badge","tags":["add","staff"]},
+    {"key":"create-exam","subject":"an exam paper on a clipboard with a pencil and a small hourglass beside it, no letters, no numbers, no writing anywhere","tags":["create","exam"]},
+    {"key":"publish-results","subject":"a trophy cup next to a report card with three check marks, no letters, no numbers, no writing anywhere","tags":["publish","results"]},
+    {"key":"post-announcement","subject":"a megaphone with sound waves coming out and a small bell beside it","tags":["post","announcement"]},
+    {"key":"leave-approvals","subject":"a desk calendar with a round check mark badge and a small cross badge in front, no letters, no numbers, no writing anywhere","tags":["leave","approvals"]},
+    {"key":"library","subject":"a small bookshelf filled with books and an open book lying in front","tags":["library"]},
+    {"key":"school-branding","subject":"a painter's palette with a paintbrush leaning on a small school building","tags":["school","branding"]},
+    {"key":"parent-quick-tour","subject":"a parent figure holding hands with a small child figure in front of a small house","tags":["parent","quick","tour"]},
+    {"key":"portal-classwork","subject":"an open notebook with a pencil, a small alarm clock and a stack of books, no letters, no numbers, no writing anywhere","tags":["portal","classwork"]},
+    {"key":"pay-fees","subject":"a smartphone with a credit card and plain coins floating in front of it, no letters, no numbers, no writing anywhere","tags":["pay","fees"]},
+    {"key":"apply-leave","subject":"a desk calendar with a paper plane flying out from it, no letters, no numbers, no writing anywhere","tags":["apply","leave"]}
+  ]
+}

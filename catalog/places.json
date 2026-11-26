@@ -1,0 +1,9 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Places",
+  "description": "Buildings and places.",
+  "style": "3d",
+  "icons": [
+    {"key":"school","subject":"a school building with a clock tower, a flag on top, wide steps and a front gate","tags":["school"]}
+  ]
+}

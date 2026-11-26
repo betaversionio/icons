@@ -1,0 +1,13 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Notifications",
+  "description": "Kinds of notifications.",
+  "style": "3d",
+  "icons": [
+    {"key":"general","subject":"a notification bell with a small round badge on top, no letters, no numbers, no writing anywhere","tags":["general"]},
+    {"key":"academic","subject":"a notification bell next to a stack of books and a graduation cap, no letters, no numbers, no writing anywhere","tags":["academic"]},
+    {"key":"fee","subject":"a notification bell next to a stack of plain coins, no letters, no numbers, no writing anywhere","tags":["fee"]},
+    {"key":"event","subject":"a notification bell next to a desk calendar with a star, no letters, no numbers, no writing anywhere","tags":["event"]},
+    {"key":"emergency","subject":"a notification bell next to a warning triangle with an exclamation mark and a small siren light","tags":["emergency"]}
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  // Editor
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.organizeImports": "never"
+  },
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.rulers": [100],
+  "editor.wordWrap": "on",
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": true,
+
+  // TypeScript: the root has TypeScript 7 (native, no tsserver), so the editor
+  // uses the web app's TypeScript 5.
+  "js/ts.tsdk.path": "apps/web/node_modules/typescript/lib",
+  "js/ts.tsdk.promptToUseWorkspaceVersion": true,
+  "js/ts.preferences.quoteStyle": "single",
+  "js/ts.updateImportsOnFileMove.enabled": "always",
+
+  // Files
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "files.eol": "\n",
+  "files.exclude": {
+    "**/.git": true,
+    "**/.DS_Store": true,
+    "**/.turbo": true,
+    "**/dist": true
+  },
+  "files.watcherExclude": {
+    "**/node_modules/**": true,
+    "**/.next/**": true,
+    "**/.turbo/**": true,
+    "**/dist/**": true,
+    ".cache/**": true
+  },
+
+  // Search: skip build output and the model renders in .cache
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/.next": true,
+    "**/dist": true,
+    ".cache": true,
+    "packages/library/svg": true,
+    "pnpm-lock.yaml": true
+  },
+
+  // Catalog files get autocomplete + validation from the schema.
+  "json.schemas": [{ "fileMatch": ["/catalog/*.json", "!/catalog/_schema.json"], "url": "./catalog/_schema.json" }],
+
+  // Prettier (mirrors .prettierrc for files without a config nearby)
+  "prettier.singleQuote": true,
+  "prettier.trailingComma": "all",
+  "prettier.printWidth": 100,
+  "prettier.tabWidth": 2,
+  "prettier.semi": true,
+  "prettier.arrowParens": "always",
+  "prettier.endOfLine": "lf",
+
+  // ESLint (the web app has its own flat config)
+  "eslint.workingDirectories": [{ "mode": "auto" }],
+  "eslint.validate": ["javascript", "javascriptreact", "typescript", "typescriptreact"],
+
+  // Python tracers are formatted by hand; don't let Prettier touch them.
+  "[python]": { "editor.formatOnSave": false, "editor.defaultFormatter": null },
+  // SVGs are generated: never format them.
+  "[svg]": { "editor.formatOnSave": false },
+  "[xml]": { "editor.formatOnSave": false },
+
+  // Explorer
+  "explorer.compactFolders": false,
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.patterns": {
+    "package.json": "pnpm-lock.yaml, pnpm-workspace.yaml, .npmrc, .nvmrc, turbo.json",
+    "tsconfig.json": "tsconfig.*.json, next-env.d.ts",
+    "README.md": "CLAUDE.md, AGENTS.md",
+    ".prettierrc": ".prettierignore, .editorconfig",
+    ".gitignore": ".gitattributes"
+  }
+}

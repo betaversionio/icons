@@ -1,0 +1,13 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Gate Pass",
+  "description": "Visitors, pick-ups and passes.",
+  "style": "3d",
+  "icons": [
+    {"key":"student","subject":"a schoolboy with a backpack holding the hand of a parent walking out through an open school gate","tags":["student"]},
+    {"key":"staff","subject":"a teacher figure with a briefcase walking out of a small school gate","tags":["staff"]},
+    {"key":"visitor","subject":"a visitor figure wearing a lanyard badge standing beside a reception desk","tags":["visitor"]},
+    {"key":"gate","subject":"a closed iron school gate with a small guard booth beside it","tags":["gate"]},
+    {"key":"scan","subject":"a smartphone scanning a large QR code card with a scan beam","tags":["scan"]}
+  ]
+}

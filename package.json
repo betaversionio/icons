@@ -1,0 +1,20 @@
+{
+  "name": "icons",
+  "private": true,
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "type-check": "turbo type-check",
+    "icons": "pnpm --filter @icons/generator icons"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.8",
+    "turbo": "^2.11.13",
+    "typescript": "^7.0.2"
+  }
+}

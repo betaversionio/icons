@@ -1,0 +1,10 @@
+cloudy|two puffy rounded clouds overlapping
+storm|a dark puffy cloud with a zigzag lightning bolt below it
+archive|a closed cardboard box with a metal zipper running across its lid
+spreadsheet|a sheet of paper with a folded top corner showing a grid of square table cells and a tiny bar chart, no letters, no numbers
+rocket|a small rocket ship with round window and two fins, tilted upward
+lock|a closed padlock with a thick round shackle and a keyhole
+gift|a square gift box with a ribbon and a bow on top
+house|a small house with a pitched roof, a door and one square window
+coffee|a coffee mug with a handle and a saucer underneath
+pin|a map location pin standing on a small round base

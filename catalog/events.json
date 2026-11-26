@@ -1,0 +1,14 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Events",
+  "description": "Types of events and occasions.",
+  "style": "3d",
+  "icons": [
+    {"key":"general","subject":"a large tear-off desk calendar with a pin and a small star badge","tags":["general"]},
+    {"key":"holiday","subject":"a beach umbrella over a sun lounger with a small beach ball beside it","tags":["holiday"]},
+    {"key":"exam","subject":"an exam answer sheet on a clipboard with a pencil and a small round stopwatch","tags":["exam"]},
+    {"key":"sports","subject":"a winners trophy cup on a podium with a football beside it","tags":["sports"]},
+    {"key":"cultural","subject":"a pair of comedy and tragedy theatre masks with a small musical note beside them","tags":["cultural"]},
+    {"key":"meeting","subject":"a round meeting table with three chairs around it and a presentation board behind","tags":["meeting"]}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Announcements",
+  "description": "Who an announcement is for.",
+  "style": "3d",
+  "icons": [
+    {"key":"whole-school","subject":"a megaphone in front of a small school building with a flag on the roof, no letters, no numbers, no writing anywhere","tags":["whole","school"]},
+    {"key":"classes","subject":"a megaphone next to a small chalkboard on an easel, no letters, no numbers, no writing anywhere","tags":["classes"]},
+    {"key":"sections","subject":"a megaphone next to three small desks in a row, no letters, no numbers, no writing anywhere","tags":["sections"]},
+    {"key":"students","subject":"a megaphone next to a student figure with a backpack","tags":["students"]},
+    {"key":"staff","subject":"a megaphone next to a teacher figure holding a book","tags":["staff"]},
+    {"key":"staff-only","subject":"a megaphone next to a teacher figure and a small padlock","tags":["staff","only"]},
+    {"key":"announcements","subject":"a large megaphone with sound waves and a pinned paper notice behind it, no letters, no numbers, no writing anywhere","tags":["announcements"]}
+  ]
+}

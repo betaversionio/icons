@@ -1,0 +1,13 @@
+{
+  "$schema": "./_schema.json",
+  "title": "AI",
+  "description": "Artificial intelligence and smart features.",
+  "style": "3d",
+  "icons": [
+    {"key": "robot", "subject": "a friendly rounded robot head with an antenna and two round eyes", "tags": ["bot", "assistant", "automation"]},
+    {"key": "sparkles", "subject": "three four-pointed sparkle stars of different sizes", "tags": ["magic", "ai", "generate"]},
+    {"key": "ai-chip", "subject": "a flat square computer chip with short metal pins along all four sides and a small sparkle star on top, no letters, no numbers, no writing anywhere", "tags": ["processor", "model", "smart"]},
+    {"key": "magic-wand", "subject": "a magic wand with a star at its tip and small sparkles around it", "tags": ["generate", "auto", "magic"]},
+    {"key": "neural-network", "subject": "a small network of round nodes in three columns joined by lines", "tags": ["model", "machine learning", "deep learning"]}
+  ]
+}
