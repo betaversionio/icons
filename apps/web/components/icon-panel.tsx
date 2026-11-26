@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { ArrowLeft2, ArrowRight2, Code1, DocumentDownload, Gallery, Mouse } from 'iconsax-react';
+import { ArrowLeft2, ArrowRight2, Code1, DocumentDownload, Gallery, Link2, Mouse } from 'iconsax-react';
 import type { Icon, IconVariant } from '@betaversion/icons';
 import { Badge } from '@icons/ui/components/badge';
 import { Button } from '@icons/ui/components/button';
@@ -107,11 +107,25 @@ export function IconPanel({ icon, look, onStep }: { icon: Icon | null; look: Loo
               </div>
             </div>
 
-            <div>
-              <h2 className="text-lg font-semibold">{icon.name}</h2>
-              <p className="font-mono text-xs text-muted-foreground">
-                {icon.id} · &lt;{icon.component} /&gt;
-              </p>
+            <div className="flex items-start justify-between gap-3">
+              <div className="min-w-0">
+                <h2 className="text-lg font-semibold">{icon.name}</h2>
+                <p className="truncate font-mono text-xs text-muted-foreground">
+                  {icon.id} · &lt;{icon.component} /&gt;
+                </p>
+              </div>
+              {/* The URL holds this icon, colours and style, so the link shows exactly this. */}
+              <Button
+                variant="outline"
+                size="sm"
+                className="shrink-0 rounded-full"
+                onClick={async () => {
+                  await navigator.clipboard.writeText(window.location.href);
+                  toast.success('Link copied', { description: 'It opens this icon in your colours and style.' });
+                }}
+              >
+                <Link2 color="currentColor" /> Copy link
+              </Button>
             </div>
 
             {/* At the sizes people will actually use it. */}

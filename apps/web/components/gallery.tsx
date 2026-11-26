@@ -11,6 +11,7 @@ import { IconPanel } from '@/components/icon-panel';
 import { IconView } from '@/components/icon-view';
 import { Logo } from '@/components/logo';
 import { SettingsPanel } from '@/components/settings-panel';
+import { SiteLinks } from '@/components/site-links';
 import { ThemeSwitch } from '@/components/theme-switch';
 import { BACKDROPS, DEFAULT_LOOK, animClass, iconColours, type Look } from '@/lib/options';
 import { useMedia } from '@/lib/use-media';
@@ -18,16 +19,37 @@ import { useMedia } from '@/lib/use-media';
 const isTyping = (t: EventTarget | null) =>
   t instanceof HTMLElement && !!t.closest('input, textarea, select, [contenteditable=true], [role=listbox], [role=slider]');
 
-export function Gallery({ sets, icons }: { sets: IconSet[]; icons: Icon[] }) {
-  const [query, setQuery] = useState('');
-  const [set, setSet] = useState<string | null>(null);
-  const [look, setLook] = useState<Look>(DEFAULT_LOOK);
-  const [selectedId, setSelectedId] = useState<string | null>(null);
+/** What's on screen; kept in the URL (see gallery-url.tsx) so any view can be shared as a link. */
+export interface ViewState {
+  query: string;
+  set: string | null;
+  icon: string | null;
+  look: Look;
+}
+export type ViewPatch = Partial<Omit<ViewState, 'look'>> & { look?: Partial<Look> };
+
+export const DEFAULT_VIEW: ViewState = { query: '', set: null, icon: null, look: DEFAULT_LOOK };
+
+export function Gallery({
+  sets,
+  icons,
+  state,
+  update,
+}: {
+  sets: IconSet[];
+  icons: Icon[];
+  state: ViewState;
+  update: (patch: ViewPatch) => void;
+}) {
+  const { query, set, look, icon: selectedId } = state;
+  const setQuery = (query: string) => update({ query });
+  const setSet = (set: string | null) => update({ set });
+  const setSelectedId = useCallback((icon: string | null) => update({ icon }), [update]);
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const search = useRef<HTMLInputElement>(null);
   const wide = useMedia('(min-width: 1280px)'); // right panel docked (else a sheet)
   const large = useMedia('(min-width: 1024px)'); // sidebar docked (else a sheet)
-  const onLook = useCallback((patch: Partial<Look>) => setLook((l) => ({ ...l, ...patch })), []);
+  const onLook = useCallback((patch: Partial<Look>) => update({ look: patch }), [update]);
 
   const q = query.trim().toLowerCase();
   const shown = useMemo(
@@ -42,18 +64,14 @@ export function Gallery({ sets, icons }: { sets: IconSet[]; icons: Icon[] }) {
   const selected = icons.find((i) => i.id === selectedId) ?? null;
   const setTitle = set ? (sets.find((s) => s.id === set)?.title ?? set) : 'All icons';
   const step = useCallback(
-    (delta: number) =>
-      setSelectedId((id) => {
-        if (!shown.length) return id;
-        const at = shown.findIndex((i) => i.id === id);
-        return shown[(at + delta + shown.length) % shown.length]!.id;
-      }),
-    [shown],
+    (delta: number) => {
+      if (!shown.length) return;
+      const at = shown.findIndex((i) => i.id === selectedId);
+      setSelectedId(shown[(at + delta + shown.length) % shown.length]!.id);
+    },
+    [shown, selectedId, setSelectedId],
   );
-  const clearFilters = () => {
-    setQuery('');
-    setSet(null);
-  };
+  const clearFilters = () => update({ query: '', set: null });
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -71,7 +89,7 @@ export function Gallery({ sets, icons }: { sets: IconSet[]; icons: Icon[] }) {
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [step]);
+  }, [step, setSelectedId]);
 
   // Keep the selected cell in view while stepping through icons.
   useEffect(() => {
@@ -86,29 +104,29 @@ export function Gallery({ sets, icons }: { sets: IconSet[]; icons: Icon[] }) {
   const panel = <IconPanel icon={selected} look={look} onStep={step} />;
 
   return (
-    <div className="flex h-dvh flex-col" style={iconColours(look)}>
+    <div className="flex min-h-dvh flex-col lg:h-dvh" style={iconColours(look)}>
       {/* Header */}
-      <header className="flex h-16 shrink-0 items-center gap-3 border-b px-4 lg:px-5">
+      <header className="sticky top-0 z-30 flex h-16 shrink-0 items-center gap-2 border-b bg-background px-3 sm:gap-3 sm:px-4 lg:static lg:px-5">
         <div className="flex items-center gap-2.5">
           <Logo className="size-8 text-foreground" />
-          <span className="text-lg font-semibold tracking-tight">BetaIcons</span>
+          <span className="hidden text-lg font-semibold tracking-tight min-[420px]:inline">BetaIcons</span>
         </div>
-        <span className="hidden text-sm text-muted-foreground sm:inline">{icons.length} recolourable icons · 3D and flat</span>
         <div className="ml-auto flex items-center gap-2">
           <Button variant="outline" className="rounded-full lg:hidden" aria-label="Customise" onClick={() => setSidebarOpen(true)}>
             <Setting4 color="currentColor" /> <span className="hidden sm:inline">Customise</span>
           </Button>
+          <SiteLinks />
           <ThemeSwitch />
         </div>
       </header>
 
-      <div className="flex min-h-0 flex-1">
+      <div className="flex flex-1 lg:min-h-0">
         {/* Left: categories and settings */}
         <aside className="hidden w-72 shrink-0 overflow-y-auto border-r lg:block">{sidebar}</aside>
 
         {/* Centre: toolbar + grid */}
         <main className="flex min-w-0 flex-1 flex-col">
-          <div className="flex h-16 shrink-0 items-center gap-3 border-b px-4 lg:px-5">
+          <div className="sticky top-16 z-20 flex h-16 shrink-0 items-center gap-3 border-b bg-background px-4 lg:static lg:px-5">
             <div className="relative flex min-w-0 flex-1 items-center">
               <SearchNormal1 color="currentColor" className="pointer-events-none absolute left-0 size-5 text-muted-foreground" />
               <input
@@ -136,7 +154,7 @@ export function Gallery({ sets, icons }: { sets: IconSet[]; icons: Icon[] }) {
             </div>
           </div>
 
-          <div className="flex h-10 shrink-0 items-center justify-between border-b px-4 text-xs text-muted-foreground lg:px-5">
+          <div className="sticky top-32 z-20 flex h-10 shrink-0 items-center justify-between border-b bg-background px-4 text-xs text-muted-foreground lg:static lg:px-5">
             <span>
               <span className="font-medium text-foreground">{setTitle}</span> · {shown.length} {shown.length === 1 ? 'icon' : 'icons'}
               {q && <> matching “{query.trim()}”</>}
@@ -148,9 +166,9 @@ export function Gallery({ sets, icons }: { sets: IconSet[]; icons: Icon[] }) {
             )}
           </div>
 
-          <div className="min-h-0 flex-1 overflow-y-auto">
+          <div className="flex-1 lg:min-h-0 lg:overflow-y-auto">
             {shown.length === 0 ? (
-              <div className="flex h-full flex-col items-center justify-center gap-3 p-8 text-center">
+              <div className="flex h-full flex-col items-center justify-center gap-3 px-8 py-24 text-center">
                 <p className="text-muted-foreground">No icons match “{query.trim()}”.</p>
                 <Button variant="outline" className="rounded-full" onClick={clearFilters}>
                   Clear filters
@@ -171,7 +189,7 @@ export function Gallery({ sets, icons }: { sets: IconSet[]; icons: Icon[] }) {
                         aria-pressed={active}
                         aria-label={icon.name}
                         className={cn(
-                          'group relative flex aspect-square items-center justify-center border-r border-b outline-none transition-colors focus-visible:z-10 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset',
+                          'group relative flex aspect-square scroll-mt-44 scroll-mb-4 items-center justify-center border-r border-b outline-none transition-colors focus-visible:z-10 lg:scroll-mt-0 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset',
                           BACKDROPS[look.backdrop].className,
                           look.backdrop === 'page' && (active ? 'bg-accent' : 'hover:bg-accent/50'),
                           active && 'ring-2 ring-primary ring-inset',

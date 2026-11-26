@@ -38,6 +38,7 @@ pnpm icons retrace <set|all> [keys…]     # re-trace kept renders after changin
 pnpm icons clean                         # drop unpicked drafts
 node tools/generator/scripts/import-exostudy.ts <exostudy> [--flat-only]  # import exostudy's icon sets (see the script)
 node tools/generator/scripts/readme-images.ts   # re-bake docs/readme/*.svg (the README's recolour demo) after a library build
+uv run apps/web/scripts/site-assets.py          # favicons + og.png share image (after a library build; the icon count is in og.png)
 pnpm --filter @betaversion/icons build       # rebuild the manifest after adding SVGs
 ```
 
@@ -82,6 +83,8 @@ The batch renderer must call `mx.clear_cache()` after every image: MLX otherwise
 - `"locked": true` on a catalog icon keeps its current SVG: `retrace` skips it. Used where our tracer loses fine detail the original SVG has (3 imported exostudy icons).
 - 18 sets (School, School Subjects, Guides, …) came from exostudy (`packages/brand/icons` + its `apps/web/scripts/icons/*.tsv` and `renders-*`). Icons with a kept render were re-traced; the rest keep exostudy's SVG with a flat version built from its layers (`flatFromSvg`).
 - `packages/library/dist` is build output; only `svg/` is committed.
+- Website state lives in the URL (nuqs, `components/gallery-url.tsx`): `?icon=set/key&set=…&q=…&p=HEX&s=HEX&style=flat&anim=…&bg=…&size=…`; defaults are left out. Keep params short and stable, they're shared links.
+- SEO: metadata in `app/layout.tsx`, site URL/name in `lib/site.ts`; `manifest.ts`, `robots.ts`, `sitemap.ts`, `llms.txt/`, `llms-full.txt/` are static routes generated from the library.
 - Website icons: `iconsax-react`, like exostudy. Always pass `color="currentColor"` (its default is a fixed dark grey that vanishes in dark mode); `variant="Bulk"`/`"Bold"` for selected or emphasised states. Font: Poppins (`--font-poppins`).
 - Website UI: build with `@icons/ui` components (not hand-rolled inputs/modals). The app's `globals.css` imports `@icons/ui/globals.css` and `@source`s the package so Tailwind sees its classes.
 - Website code: Next.js 16 has breaking changes vs older versions. Read `apps/web/AGENTS.md` and the bundled docs in `apps/web/node_modules/next/dist/docs/` before using Next APIs.
