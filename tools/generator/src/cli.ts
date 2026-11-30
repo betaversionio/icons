@@ -9,12 +9,16 @@
  *   pick <set> <key> <seed>           keep one variant
  *   retrace <set|all> [keys…]         re-trace kept renders (after tracer changes)
  *   clean                             drop unpicked variants
+ *   sheet <set|set/key>… [--drafts]   contact sheet PNG to review icons (or pending drafts)
+ *   image "<prompt>" [--size 1024x576] [--count N] [--seed N] [--out file.png]
+ *                                     any image with the same local model (no icon style, no tracing)
  */
+import { spawnSync } from 'node:child_process';
 import { copyFileSync, existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { loadAll, loadSet, setIds, type CatalogSet } from './catalog.ts';
-import { CATALOG, VARIANTS, flatPath, renderPath, svgPath, variantDir } from './paths.ts';
+import { CACHE, CATALOG, IMAGES, PYTHON, ROOT, VARIANTS, flatPath, renderPath, svgPath, variantDir } from './paths.ts';
 import { missingTools, renderBatch, trace, traceAll, type RenderJob } from './pipeline.ts';
 import { writeReview } from './review.ts';
 import { STYLE_NAMES, type StyleName } from './styles.ts';
@@ -27,6 +31,10 @@ const { positionals, values } = parseArgs({
     force: { type: 'boolean', short: 'f' },
     title: { type: 'string' },
     style: { type: 'string' },
+    size: { type: 'string' },
+    count: { type: 'string', short: 'n' },
+    out: { type: 'string', short: 'o' },
+    drafts: { type: 'boolean' },
   },
 });
 const [command, ...args] = positionals;
@@ -123,7 +131,7 @@ const commands: Record<string, () => void | Promise<void>> = {
     const all = work.flatMap((w) => w.jobs);
     console.log(`Rendering ${all.length} image${all.length === 1 ? '' : 's'} for ${work.length} icon${work.length === 1 ? '' : 's'} (one model load)…`);
     renderBatch(all);
-    const notes = await traceAll(all.map((j) => ({ style: j.style, png: j.out, svg: j.svg })));
+    const notes = await traceAll(all.map((j) => ({ style: j.style!, png: j.out, svg: j.svg })));
     let at = 0;
     for (const w of work) {
       console.log(`→ ${w.label}${variants === 1 ? ` ${notes[at]}` : `: ${variants} variants`}`);
@@ -170,6 +178,41 @@ const commands: Record<string, () => void | Promise<void>> = {
         console.log(`→ ${set.id}/${icon.key} ${trace(set.style, png, svgPath(set.id, icon.key))}`);
       }
     }
+  },
+
+  /** A PNG to review icons by eye: render | 3D | flat (second palette). --drafts: pending drafts per seed. */
+  sheet() {
+    if (!args.length) fail('usage: pnpm icons sheet <set|set/key>… [--drafts]');
+    const name = `${values.drafts ? 'drafts-' : ''}${args.join('_').replace(/[^a-z0-9_-]+/gi, '-')}`.slice(0, 80);
+    const out = join(CACHE, 'sheets', `${name}.png`);
+    const res = spawnSync(
+      'uv',
+      ['run', '--quiet', '--no-project', join(PYTHON, 'contact_sheet.py'), ROOT, out, ...(values.drafts ? ['--drafts'] : []), ...args],
+      { encoding: 'utf8' },
+    );
+    if (res.status !== 0) fail(res.stderr.trim() || 'contact sheet failed');
+    console.log(`✔ ${out}`);
+  },
+
+  /** Any image from a prompt, with the same local model: illustrations, hero images, backgrounds… */
+  image() {
+    requireTools();
+    const prompt = args.join(' ').trim();
+    if (!prompt) fail('usage: pnpm icons image "<prompt>" [--size 1024x576] [--count N] [--seed N] [--out file.png]');
+    // The model works in 16 px steps; clamp to what fits comfortably in memory on a laptop.
+    const [w, h] = (values.size ?? '1024x1024').split('x').map((n) => Math.min(2048, Math.max(256, Math.round(Number(n) / 16) * 16)));
+    if (!w || !h) fail('--size must look like 1024x576');
+    const count = Math.max(1, Math.min(20, Number(values.count ?? 1)));
+    const seed = Number(values.seed ?? Math.floor(Math.random() * 100_000));
+    const stem = prompt.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48) || 'image';
+    const outFor = (s: number) =>
+      values.out ? (count === 1 ? values.out : values.out.replace(/(\.png)?$/, `-${s}.png`)) : join(IMAGES, `${stem}-${s}.png`);
+    const jobs = seedsFrom(seed, count).map((s) => ({ prompt, seed: s, out: outFor(s), width: w, height: h }));
+    const t = performance.now();
+    console.log(`Rendering ${count} image${count === 1 ? '' : 's'} at ${w}×${h}…`);
+    renderBatch(jobs);
+    for (const j of jobs) console.log(`→ ${j.out}`);
+    console.log(`✔ ${count} in ${seconds(t)} (re-run a favourite with --seed ${jobs[0]!.seed}${count > 1 ? ', etc.' : ''})`);
   },
 
   clean() {

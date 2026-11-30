@@ -43,7 +43,8 @@ function snippets(icon: Icon, primary: string, secondary: string, variant: IconV
     {
       title: 'Usage',
       lang: 'tsx',
-      code: `import { ${C} } from '${pkg}';\n\nexport function Example() {\n  return (\n    <${C}\n      size={48}${variant === 'flat' ? '\n      variant="flat"' : ''}\n      primary="${primary}"\n      secondary="${secondary}"\n    />\n  );\n}`,
+      // React Native's bundler keeps unused exports, so import the icon's own file there.
+      code: `${platform === 'react' ? `import { ${C} } from '${pkg}';` : `import ${C} from '${pkg}/${C}';`}\n\nexport function Example() {\n  return (\n    <${C}\n      size={48}${variant === 'flat' ? '\n      variant="flat"' : ''}\n      primary="${primary}"\n      secondary="${secondary}"\n    />\n  );\n}`,
     },
     {
       title: 'Brand colours for every icon',

@@ -14,6 +14,13 @@ const PKG = fileURLToPath(new URL('../', import.meta.url));
 interface CatalogIcon { key: string; subject: string; tags?: string[] }
 interface CatalogFile { title: string; description?: string; style: string; icons: CatalogIcon[] }
 
+/** What the icon shows, from its catalog subject minus the instructions meant for the model. */
+const describe = (subject: string) =>
+  subject
+    .replace(/,?\s*no (letters|mouse pointer|numbers|writing)[^,]*(,\s*no [^,]*)*$/i, '')
+    .replace(/,?\s*no (letters|numbers|writing)[^,]*/gi, '')
+    .trim();
+
 const titleCase = (key: string) => key.split('-').map((w) => w[0]!.toUpperCase() + w.slice(1)).join(' ');
 /** Component name in @betaversion/icons-react(-native): set + key in PascalCase, e.g. weather/partly-cloudy → WeatherPartlyCloudy.
  *  Public API like the ids themselves: renaming a set or key renames the component. */
@@ -43,6 +50,7 @@ for (const file of readdirSync(`${ROOT}catalog`).filter((f) => f.endsWith('.json
       component: componentName(id, icon.key),
       style: set.style,
       tags: icon.tags ?? [],
+      description: describe(icon.subject),
       svg: readFileSync(svgFile, 'utf8').trim(),
       flat: existsSync(svgFile.replace(/\.svg$/, '.flat.svg')) ? readFileSync(svgFile.replace(/\.svg$/, '.flat.svg'), 'utf8').trim() : null,
     });
@@ -94,6 +102,8 @@ export interface Icon {
   component: string;
   style: string;
   tags: string[];
+  /** What the icon shows, e.g. "a small rocket taking off with a puff of smoke below it". */
+  description: string;
   /** 3D SVG markup (colours from --icon-primary / --icon-secondary). */
   svg: string;
   /** Flat version traced from the same render, or null if it hasn't been traced yet. */

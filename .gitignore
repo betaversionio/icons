@@ -8,3 +8,6 @@ out/
 !.env.example
 .DS_Store
 *.log
+
+# personal Claude Code settings
+.claude/settings.local.json

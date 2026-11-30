@@ -12,7 +12,7 @@ Turborepo + pnpm, Node 26. Apple Silicon Mac required for generation (mflux).
 | `tools/generator` | `@icons/generator` | CLI (`pnpm icons …`): render with the model, trace to SVG, variants, review, pick. Plain TS run by Node 26 (no build). |
 | `tools/generator/python` | — | Tracers (`trace_3d.py`, `trace_flat.py`), run with `uv run` (deps declared inline). |
 | `packages/library` | `@betaversion/icons` | The finished SVGs (`svg/<set>/<key>.svg` 3D + `<key>.flat.svg` flat, committed) and `dist/` (manifest + typed module, built). |
-| `packages/react`, `packages/react-native` | `@betaversion/icons-react`, `@betaversion/icons-react-native` | One component per icon (`<WeatherRain size primary secondary title />`, `IconProvider` for defaults), generated from the library by `scripts/build.ts` into `dist/` (built, not committed). Native uses `react-native-svg`; web falls back to the CSS variables. |
+| `packages/react`, `packages/react-native` | `@betaversion/icons-react`, `@betaversion/icons-react-native` | One component per icon (`<WeatherRain size primary secondary title />`, `IconProvider` for defaults), generated from the library by `scripts/build.ts` into `dist/` (built, not committed): `dist/runtime.js` (IconProvider + factory, one shared context), `dist/icons/<Name>.js` per icon (subpath export `pkg/<Name>`; React Native should use these, Metro keeps unused exports), `dist/index.js` re-exporting all. Native uses `react-native-svg`; web falls back to the CSS variables. |
 | `packages/ui` | `@icons/ui` | shadcn/ui (new-york, zinc, lucide) components + theme, same setup as exostudy's `@exo/ui`. Import `@icons/ui/components/<name>`; add new ones from shadcn into `src/components/ui/` and export them in `src/index.ts`. |
 | `apps/web` | `@icons/web` | Next.js 16 site on port 3005: browse, search, recolour, animate, download SVG/PNG. |
 | `renders/<set>/<key>.png` | — | The kept render behind each library SVG: the source art. **Committed**: re-trace (or trace into a new style) without the model. `renders/_experiments/` holds prompt/tracer tests. |
@@ -35,7 +35,9 @@ pnpm icons gen <set> --variants 4        # 4 drafts per icon into .cache/variant
 pnpm icons review                        # rebuild .cache/variants/review.html
 pnpm icons pick <set> <key> <seed>       # keep one draft
 pnpm icons retrace <set|all> [keys…]     # re-trace kept renders after changing a tracer (no model)
-pnpm icons clean                         # drop unpicked drafts
+pnpm icons clean                         # drop unpicked drafts (all of them: prefer deleting your own .cache/variants/<set>/<key>)
+pnpm icons sheet <set|set/key…> [--drafts]  # contact sheet PNG (.cache/sheets/) to review icons or pending drafts by eye
+pnpm icons image "<prompt>" [--size 1024x576] [--count N] [--seed N] [--out f.png]  # a normal image, same local model, no icon style/tracing
 node tools/generator/scripts/import-exostudy.ts <exostudy> [--flat-only]  # import exostudy's icon sets (see the script)
 node tools/generator/scripts/readme-images.ts   # re-bake docs/readme/*.svg (the README's recolour demo) after a library build
 uv run apps/web/scripts/site-assets.py          # favicons + og.png share image (after a library build; the icon count is in og.png)
@@ -45,6 +47,12 @@ pnpm --filter @betaversion/icons build       # rebuild the manifest after adding
 Timing on an M5 Pro: ~10 s per render; a `gen` run renders everything in one process (`python/render_batch.py`, one model load) and traces in parallel. About 1 render in 4 needs a re-roll, so default to **one draft per icon** and use `--variants 3` only for re-rolls: ~15 s per finished icon instead of ~35 s.
 
 The batch renderer must call `mx.clear_cache()` after every image: MLX otherwise keeps ~8 GB of freed GPU memory per render, the Mac starts swapping and renders slow from 10 s to 40 s.
+
+## Skills
+
+- `.claude/skills/betaicons-generator/`: the full workflow for adding/re-rolling icons and generating normal images here (use it when asked to make icons).
+- `skills/betaicons/`: the public skill for *using* BetaIcons in other projects (search by meaning via `scripts/betaicons.mjs`, which reads the live `llms-full.txt`; add via npm or SVG). Linked into `.claude/skills/betaicons`. Users install it with `npx degit betaversionio/icons/skills/betaicons ~/.claude/skills/betaicons`.
+- The library manifest includes `description` (the subject minus model instructions); search on the site, in `llms-full.txt` and in the skill matches it, so subjects double as search text.
 
 ## Making a new set (the workflow)
 

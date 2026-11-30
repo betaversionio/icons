@@ -25,6 +25,7 @@ on the icon or any parent. Icon ids are \`<category>/<name>\`, e.g. \`${example.
 
 ## Find an icon
 
+- Agent skill (Claude Code and other SKILL.md tools): ${LINKS.github}/tree/main/skills/betaicons — search by meaning and add icons in the project's colours
 - [Full icon list](${SITE_URL}/llms-full.txt): every id, component name and search tags
 - [Website](${SITE_URL}/): search, recolour, download SVG/PNG, copy code
 

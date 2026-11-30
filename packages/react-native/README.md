@@ -24,7 +24,8 @@ npm install @betaversion/icons-react-native react-native-svg
 ## Use
 
 ```tsx
-import { DeveloperDeploy, WeatherRain } from '@betaversion/icons-react-native';
+import DeveloperDeploy from '@betaversion/icons-react-native/DeveloperDeploy';
+import WeatherRain from '@betaversion/icons-react-native/WeatherRain';
 
 <DeveloperDeploy size={48} primary="#7C3AED" secondary="#10B981" />
 <WeatherRain size={32} variant="flat" title="Rain" />
@@ -59,7 +60,15 @@ Props on an icon win over `IconProvider`.
 
 Each component is the category and icon name in PascalCase: `weather/partly-cloudy` → `WeatherPartlyCloudy`, `essentials/settings` → `EssentialsSettings`. Find any icon and copy its code at **[betaversionio.github.io/icons](https://betaversionio.github.io/icons/)**.
 
-Every icon is a separate export with no side effects, so your bundle only includes the icons you import.
+## One file per icon
+
+Every icon is also its own entry point, so only that icon is loaded:
+
+```tsx
+import WeatherRain from '@betaversion/icons-react-native/WeatherRain';   // or: import { WeatherRain } from '@betaversion/icons-react-native/WeatherRain'
+```
+
+**Use this in React Native.** Metro doesn't drop unused exports, so importing from the package root bundles every icon (≈2 MB); per-icon imports bundle only the ones you use. `IconProvider` (from the root) still applies to them.
 
 ## License
 

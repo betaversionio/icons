@@ -59,7 +59,15 @@ Props on an icon win over `IconProvider`.
 
 Each component is the category and icon name in PascalCase: `weather/partly-cloudy` → `WeatherPartlyCloudy`, `essentials/settings` → `EssentialsSettings`. Find any icon and copy its code at **[betaversionio.github.io/icons](https://betaversionio.github.io/icons/)**.
 
-Every icon is a separate export with no side effects, so your bundle only includes the icons you import.
+## One file per icon
+
+Every icon is also its own entry point, so only that icon is loaded:
+
+```tsx
+import WeatherRain from '@betaversion/icons-react/WeatherRain';   // or: import { WeatherRain } from '@betaversion/icons-react/WeatherRain'
+```
+
+Importing from the package root is fine for production builds (bundlers drop unused icons, there are no side effects); per-icon imports also keep dev servers fast. `IconProvider` (from the root) applies to both.
 
 ## License
 

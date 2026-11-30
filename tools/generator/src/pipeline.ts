@@ -12,12 +12,13 @@ const MFLUX = 'mflux-generate-z-image-turbo';
 
 export const promptFor = (style: StyleName, subject: string) => STYLES[style].prompt.replaceAll('SUBJECT', subject);
 
-export interface RenderJob {
-  style: StyleName;
-  subject: string;
-  seed: number;
-  out: string;
-}
+/** An icon (a subject drawn in a style's prompt) or, with `prompt`, any image as-is. */
+export type RenderJob = { seed: number; out: string; width?: number; height?: number } & (
+  | { style: StyleName; subject: string; prompt?: undefined }
+  | { prompt: string; style?: undefined; subject?: undefined }
+);
+
+const jobPrompt = (j: RenderJob) => j.prompt ?? promptFor(j.style!, j.subject!);
 
 /** The Python interpreter mflux is installed into (from its CLI's shebang line). */
 function mfluxPython(): string {
@@ -28,7 +29,7 @@ function mfluxPython(): string {
 }
 
 /**
- * Draws 512×512 renders with the local model, all in one process: the model
+ * Draws renders (512×512 icons, or any size for images) with the local model, all in one process: the model
  * (~6 GB) loads once instead of once per image as with the mflux CLI.
  * ~10 s per image on an M-series Mac, plus one load.
  */
@@ -39,7 +40,12 @@ export function renderBatch(jobs: RenderJob[]): void {
     const spec = join(dir, 'jobs.json');
     writeFileSync(
       spec,
-      JSON.stringify({ model: MODEL, steps: 8, size: 512, jobs: jobs.map((j) => ({ prompt: promptFor(j.style, j.subject), seed: j.seed, out: j.out })) }),
+      JSON.stringify({
+        model: MODEL,
+        steps: 8,
+        size: 512,
+        jobs: jobs.map((j) => ({ prompt: jobPrompt(j), seed: j.seed, out: j.out, width: j.width ?? 512, height: j.height ?? 512 })),
+      }),
     );
     for (const j of jobs) mkdirSync(dirname(j.out), { recursive: true });
     const res = spawnSync(mfluxPython(), [join(PYTHON, 'render_batch.py'), spec], { stdio: ['ignore', 'inherit', 'pipe'], encoding: 'utf8' });

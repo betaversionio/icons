@@ -1,7 +1,8 @@
 """Render many icons with one model load (the mflux CLI reloads ~6 GB for every image).
 
 usage: <mflux's python> render_batch.py <jobs.json>
-jobs.json: {"model": "...", "steps": 8, "size": 512, "jobs": [{"prompt": "...", "seed": 11, "out": "a.png"}, ...]}
+jobs.json: {"model": "...", "steps": 8, "size": 512, "jobs": [{"prompt": "...", "seed": 11, "out": "a.png", "width"?: 1024, "height"?: 576}, ...]}
+(per-job width/height override "size"; icons are 512×512, `pnpm icons image` can be any size)
 
 Runs inside mflux's own environment (the interpreter of the installed
 `mflux-generate-z-image-turbo`), reusing its argument parser for defaults and its
@@ -36,6 +37,8 @@ def main() -> None:
         # mflux won't overwrite: it would save <name>_1.png and the old render would be traced.
         if os.path.exists(job["out"]):
             os.remove(job["out"])
+        args.width = int(job.get("width", size))
+        args.height = int(job.get("height", size))
         image = ZImageTurboCommand.generate(model, args, int(job["seed"]), job["prompt"])
         image.save(path=job["out"], export_json_metadata=False)
         # MLX keeps freed GPU buffers cached; without clearing it every image gets slower

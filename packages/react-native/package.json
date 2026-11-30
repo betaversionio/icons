@@ -1,6 +1,6 @@
 {
   "name": "@betaversion/icons-react-native",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Recolourable 3D and flat icons as React Native components (react-native-svg).",
   "keywords": [
     "icons",
@@ -33,6 +33,11 @@
     ".": {
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json",
+    "./*": {
+      "types": "./dist/icons/*.d.ts",
+      "default": "./dist/icons/*.js"
     }
   },
   "files": [

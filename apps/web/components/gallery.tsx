@@ -57,7 +57,10 @@ export function Gallery({
       icons.filter(
         (i) =>
           (!set || i.set === set) &&
-          (!q || [i.key, i.name, i.set, i.component, ...i.tags].some((w) => w.toLowerCase().includes(q))),
+          (!q ||
+            [i.key, i.name, i.set, i.component, ...i.tags].some((w) => w.toLowerCase().includes(q)) ||
+            // what it depicts, by whole word: "rocket" finds developer/deploy, "car" doesn't find "card"
+            i.description.toLowerCase().split(/[^a-z0-9]+/).some((w) => w === q || w === `${q}s`)),
       ),
     [icons, set, q],
   );
