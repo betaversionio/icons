@@ -1,0 +1,14 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Game",
+  "description": "Open-world driving game HUD: walking, driving, time of day and landmarks.",
+  "style": "3d",
+  "icons": [
+    {"key":"walking-person","subject":"a cartoon person walking mid-stride, seen from the side, simple rounded body, no letters, no numbers, no writing anywhere","tags":["walk","person","pedestrian"]},
+    {"key":"speedometer","subject":"a round car speedometer dial with a needle pointing up-right and tick marks, no letters, no numbers, no writing anywhere","tags":["speed","dial","gauge"]},
+    {"key":"sunset","subject":"a half sun setting behind a flat horizon line with three short rays above it","tags":["dusk","evening","sunset"]},
+    {"key":"landmark","subject":"a domed monument building with a large onion dome on top and two slim towers at its sides, seen from the front","tags":["monument","landmark","dome"]},
+    {"key":"traffic-light","subject":"a vertical traffic light on a short pole with three round lamps","tags":["traffic","signal"]},
+    {"key":"steering-wheel","subject":"a round car steering wheel with three spokes, seen from the front at a slight angle","tags":["drive","steering","wheel"]}
+  ]
+}

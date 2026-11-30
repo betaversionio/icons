@@ -1,0 +1,18 @@
+{
+  "$schema": "./_schema.json",
+  "title": "Architecture",
+  "description": "Plots, plans, building materials and home design.",
+  "style": "3d",
+  "icons": [
+    {"key": "compass", "subject": "a round navigation compass with a diamond-shaped needle, no letters, no numbers, no writing anywhere", "tags": ["north", "orientation", "direction"]},
+    {"key": "blueprint", "subject": "a rolled-up architectural blueprint sheet with simple room lines drawn on it, no letters, no numbers, no writing anywhere", "tags": ["floor plan", "drawing", "design"]},
+    {"key": "plot-pin", "subject": "a location map pin standing on a small square patch of grass land", "tags": ["plot", "site", "location", "land"]},
+    {"key": "sun-path", "subject": "a sun rising over a small house with a curved arc above it", "tags": ["sunlight", "daylight", "shadow", "orientation"]},
+    {"key": "cube-3d", "subject": "an isometric cube made of three visible faces", "tags": ["3d", "model", "view"]},
+    {"key": "dining-table", "subject": "a wooden dining table with two chairs tucked in", "tags": ["dining", "furniture", "table"]},
+    {"key": "wardrobe", "subject": "a tall wooden wardrobe cabinet with two front doors, two small round knobs and one drawer at the bottom", "tags": ["storage", "closet", "bedroom"]},
+    {"key": "bricks", "subject": "a small wall of rectangular clay bricks laid in staggered rows with mortar lines between them", "tags": ["material", "construction", "wall"]},
+    {"key": "handshake", "subject": "two hands shaking", "tags": ["professional", "deal", "handoff", "contractor"]},
+    {"key": "paint-roller", "subject": "a paint roller with a long handle and a small paint tray", "tags": ["finish", "paint", "wall"]}
+  ]
+}

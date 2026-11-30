@@ -156,12 +156,13 @@ Agents that don't use skills can read [llms.txt](https://betaversionio.github.io
 | Sports & Games | 16 | | Files | 7 |
 | Animals | 14 | | Careers | 6 |
 | Office | 14 | | Events | 6 |
-| Shopping | 14 | | Media | 6 |
-| Tools | 14 | | Weather | 6 |
-| Nature | 13 | | AI | 5 |
-| Campus | 12 | | AI Assistant | 5 |
-| Health | 11 | | Gate Pass | 5 |
-| Leave | 11 | | Notifications | 5 |
+| Shopping | 14 | | Game | 6 |
+| Tools | 14 | | Media | 6 |
+| Nature | 13 | | Weather | 6 |
+| Campus | 12 | | AI | 5 |
+| Health | 11 | | AI Assistant | 5 |
+| Leave | 11 | | Gate Pass | 5 |
+| Architecture | 10 | | Notifications | 5 |
 | Certificates | 10 | | Activity | 4 |
 | Devices | 10 | | Articles | 2 |
 | Website | 10 | | Places | 1 |
